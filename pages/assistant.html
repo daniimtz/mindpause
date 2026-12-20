@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- MindPause PWA -->
+    <meta charset="utf-8">
+    <meta name="format-detection" content="telephone=no, email=no, address=no">
+    <meta name="theme-color" content="#141b1a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <link rel="manifest" href="../manifest.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/pwa/icon-180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../assets/pwa/icon-192.png">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+    <script defer src="../pwa-register.js"></script>
+<!-- Fin MindPause PWA -->
+
+    
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MindPause AI</title>
+<script src="../js/main.js" defer></script>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/assistant.css">
+
+    <script type="module"
+            src="../js/ai/assistant.js"></script>
+</head>
+
+<body class="assistant-page">
+
+    <header class="chat-header">
+
+        <a href="../index.html"
+           class="back-button"
+           aria-label="Volver">←</a>
+
+        <div class="ai-avatar">AI</div>
+
+        <div class="chat-title">
+            <h1>MindPause AI</h1>
+            <p>Asistente local</p>
+        </div>
+
+        <button id="clear-chat"
+                class="clear-button"
+                aria-label="Borrar conversación">
+
+            <svg viewBox="0 0 24 24">
+                <path d="M3 6h18M9 6V3h6v3
+                         M5 6l1 15h12l1-15
+                         M10 10v7M14 10v7"/>
+            </svg>
+
+        </button>
+
+    </header>
+
+    <main id="chat-messages"
+          class="chat-messages"
+          role="log"
+          aria-live="polite">
+
+        <div class="message ai">
+            Hola. ¿Cómo te encuentras ahora mismo?
+        </div>
+
+    </main>
+
+    <footer class="chat-footer">
+
+        <div class="suggestions">
+
+            <button data-message="Tengo sobrecarga mental">
+                Sobrecarga mental
+            </button>
+
+            <button data-message="Tengo ansiedad">
+                Ansiedad
+            </button>
+
+            <button data-message="No puedo desconectar">
+                No puedo desconectar
+            </button>
+
+        </div>
+
+        <form id="chat-form" class="chat-form">
+
+            <textarea
+                id="user-input"
+                placeholder="Escribe un mensaje..."
+                aria-label="Mensaje"
+                rows="1"
+                maxlength="2000"
+                required></textarea>
+
+            <button id="send-button"
+                    type="submit"
+                    aria-label="Enviar mensaje">
+                ↑
+            </button>
+
+        </form>
+
+        <p class="privacy">
+            Procesamiento local · No sustituye a un profesional
+        </p>
+
+    </footer>
+
+</body>
+</html>

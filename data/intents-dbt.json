@@ -1,0 +1,881 @@
+[
+  {
+    "intent": "dbt_request",
+    "priority": "normal",
+    "keywords": [
+      "dbt",
+      "habilidades dbt",
+      "ejercicio dbt"
+    ],
+    "patterns": [
+      "quiero practicar dbt",
+      "quiero hacer un ejercicio dbt",
+      "quiero una habilidad dbt",
+      "quiero practicar una habilidad",
+      "quiero hacer terapia dbt"
+    ],
+    "responses": [
+      "Podemos elegir una habilidad según lo que necesites ahora. ¿Qué estás sintiendo o qué situación quieres trabajar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_wise_mind",
+    "priority": "normal",
+    "keywords": [
+      "habilidad mente sabia"
+    ],
+    "patterns": [
+      "mente sabia",
+      "quiero practicar mente sabia",
+      "ejercicio de mente sabia"
+    ],
+    "responses": [
+      "Podemos practicar Mente sabia. Integrar lo que sientes y lo que sabes antes de decidir. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "wise_mind",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_observe",
+    "priority": "normal",
+    "keywords": [
+      "habilidad observar"
+    ],
+    "patterns": [
+      "habilidad observar",
+      "quiero practicar observar",
+      "ejercicio de observacion"
+    ],
+    "responses": [
+      "Podemos practicar Observar. Atender a lo que ocurre sin tener que cambiarlo. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "observe",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_describe",
+    "priority": "normal",
+    "keywords": [
+      "habilidad describir"
+    ],
+    "patterns": [
+      "habilidad describir",
+      "quiero practicar describir",
+      "ejercicio de describir emociones"
+    ],
+    "responses": [
+      "Podemos practicar Describir. Distinguir hechos, pensamientos y emociones. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "describe",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_participate",
+    "priority": "normal",
+    "keywords": [
+      "habilidad participar"
+    ],
+    "patterns": [
+      "habilidad participar",
+      "quiero practicar participar",
+      "ejercicio de participar"
+    ],
+    "responses": [
+      "Podemos practicar Participar. Implicarte plenamente en una actividad. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "participate",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_nonjudgment",
+    "priority": "normal",
+    "keywords": [
+      "habilidad no juzgar"
+    ],
+    "patterns": [
+      "no juzgar",
+      "habilidad no juzgar",
+      "ejercicio sin juicios"
+    ],
+    "responses": [
+      "Podemos practicar No juzgar. Reconocer juicios sin confundirlos con hechos. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "nonjudgment",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_one_thing",
+    "priority": "normal",
+    "keywords": [
+      "habilidad una cosa a la vez"
+    ],
+    "patterns": [
+      "una cosa a la vez",
+      "habilidad una cosa a la vez",
+      "quiero practicar concentracion"
+    ],
+    "responses": [
+      "Podemos practicar Una cosa a la vez. Centrar la atención en una única actividad. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "one_thing",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_effectiveness",
+    "priority": "normal",
+    "keywords": [
+      "habilidad efectividad"
+    ],
+    "patterns": [
+      "habilidad efectividad",
+      "practicar efectividad",
+      "ejercicio de efectividad"
+    ],
+    "responses": [
+      "Podemos practicar Efectividad. Elegir lo que funciona para un objetivo seguro. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "effectiveness",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_stop",
+    "priority": "normal",
+    "keywords": [
+      "habilidad stop"
+    ],
+    "patterns": [
+      "habilidad stop",
+      "quiero hacer stop",
+      "ejercicio stop"
+    ],
+    "responses": [
+      "Podemos practicar STOP. Interrumpir una reacción impulsiva sin empeorar la situación. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "stop",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_pros_cons",
+    "priority": "normal",
+    "keywords": [
+      "habilidad pros y contras"
+    ],
+    "patterns": [
+      "pros y contras",
+      "ejercicio de pros y contras",
+      "quiero hacer pros y contras"
+    ],
+    "responses": [
+      "Podemos practicar Pros y contras. Comparar alternativas seguras antes de actuar. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "pros_cons",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_tipp",
+    "priority": "normal",
+    "keywords": [
+      "habilidad tipp"
+    ],
+    "patterns": [
+      "habilidad tipp",
+      "ejercicio tipp",
+      "quiero practicar tipp"
+    ],
+    "responses": [
+      "Podemos practicar TIPP. Conocer las cuatro habilidades corporales del manual. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "tipp",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_paced_breathing",
+    "priority": "normal",
+    "keywords": [
+      "habilidad respiración pausada rítmica (tipp)"
+    ],
+    "patterns": [
+      "respiracion pausada",
+      "respiracion ritmica",
+      "quiero hacer respiracion guiada"
+    ],
+    "responses": [
+      "Podemos practicar Respiración pausada rítmica (TIPP). Practicar un ritmo respiratorio cómodo. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "paced_breathing",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_paired_relaxation",
+    "priority": "normal",
+    "keywords": [
+      "habilidad relajación muscular en paralelo (tipp)"
+    ],
+    "patterns": [
+      "relajacion muscular",
+      "relajacion muscular en paralelo",
+      "ejercicio de relajacion muscular"
+    ],
+    "responses": [
+      "Podemos practicar Relajación muscular en paralelo (TIPP). Notar la diferencia entre tensión y relajación. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "paired_relaxation",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_accepts",
+    "priority": "normal",
+    "keywords": [
+      "habilidad distráete con mente sabia: aceptas"
+    ],
+    "patterns": [
+      "habilidad aceptas",
+      "ejercicio de distraccion dbt"
+    ],
+    "responses": [
+      "Podemos practicar Distráete con mente sabia: ACEPTAS. Cambiar temporalmente el foco durante un malestar intenso no peligroso. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "accepts",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_five_senses",
+    "priority": "normal",
+    "keywords": [
+      "habilidad cálmate con los cinco sentidos"
+    ],
+    "patterns": [
+      "cinco sentidos",
+      "calmarme con los sentidos",
+      "ejercicio de los cinco sentidos"
+    ],
+    "responses": [
+      "Podemos practicar Cálmate con los cinco sentidos. Elegir estímulos sensoriales agradables y tolerables. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "five_senses",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_improve",
+    "priority": "normal",
+    "keywords": [
+      "habilidad mejorar el momento: salvara"
+    ],
+    "patterns": [
+      "mejorar el momento",
+      "habilidad salvara"
+    ],
+    "responses": [
+      "Podemos practicar Mejorar el momento: SALVARA. Hacer más llevadero un momento difícil. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "improve",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_radical_acceptance",
+    "priority": "normal",
+    "keywords": [
+      "habilidad aceptación radical"
+    ],
+    "patterns": [
+      "aceptacion radical",
+      "ejercicio de aceptacion radical",
+      "practicar aceptacion radical"
+    ],
+    "responses": [
+      "Podemos practicar Aceptación radical. Reconocer hechos dolorosos que no se pueden cambiar ahora. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "radical_acceptance",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_turning_mind",
+    "priority": "normal",
+    "keywords": [
+      "habilidad redireccionar la mente"
+    ],
+    "patterns": [
+      "redireccionar la mente",
+      "habilidad redireccionar la mente"
+    ],
+    "responses": [
+      "Podemos practicar Redireccionar la mente. Volver a elegir reconocer la realidad cuando reaparece la resistencia. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "turning_mind",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_willingness",
+    "priority": "normal",
+    "keywords": [
+      "habilidad disposición abierta"
+    ],
+    "patterns": [
+      "disposicion abierta",
+      "habilidad disposicion abierta"
+    ],
+    "responses": [
+      "Podemos practicar Disposición abierta. Responder con flexibilidad a lo que requiere una situación. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "willingness",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_half_smile",
+    "priority": "normal",
+    "keywords": [
+      "habilidad media sonrisa y manos dispuestas"
+    ],
+    "patterns": [
+      "media sonrisa",
+      "manos dispuestas",
+      "media sonrisa y manos dispuestas"
+    ],
+    "responses": [
+      "Podemos practicar Media sonrisa y manos dispuestas. Explorar una postura corporal menos tensa. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "half_smile",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_mindful_thoughts",
+    "priority": "normal",
+    "keywords": [
+      "habilidad atención plena a los pensamientos actuales"
+    ],
+    "patterns": [
+      "atencion plena a los pensamientos",
+      "mindfulness de pensamientos",
+      "ejercicio de pensamientos"
+    ],
+    "responses": [
+      "Podemos practicar Atención plena a los pensamientos actuales. Observar pensamientos sin tener que obedecerlos ni analizarlos. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "mindful_thoughts",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_label_emotions",
+    "priority": "normal",
+    "keywords": [
+      "habilidad entender y etiquetar emociones"
+    ],
+    "patterns": [
+      "etiquetar emociones",
+      "identificar emociones",
+      "entender mis emociones",
+      "ejercicio de emociones"
+    ],
+    "responses": [
+      "Podemos practicar Entender y etiquetar emociones. Reconocer emociones y sus componentes. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "label_emotions",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_check_facts",
+    "priority": "normal",
+    "keywords": [
+      "habilidad verificar los hechos"
+    ],
+    "patterns": [
+      "verificar los hechos",
+      "comprobar los hechos",
+      "ejercicio verificar hechos"
+    ],
+    "responses": [
+      "Podemos practicar Verificar los hechos. Separar lo observado de las interpretaciones. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "check_facts",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_opposite_action",
+    "priority": "normal",
+    "keywords": [
+      "habilidad acción opuesta"
+    ],
+    "patterns": [
+      "accion opuesta",
+      "habilidad accion opuesta",
+      "ejercicio de accion opuesta"
+    ],
+    "responses": [
+      "Podemos practicar Acción opuesta. Elegir una acción diferente cuando el impulso no es útil o la emoción no se ajusta a los hechos. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "opposite_action",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_problem_solving",
+    "priority": "normal",
+    "keywords": [
+      "habilidad resolución de problemas"
+    ],
+    "patterns": [
+      "resolucion de problemas",
+      "ejercicio de resolver problemas",
+      "habilidad resolucion de problemas"
+    ],
+    "responses": [
+      "Podemos practicar Resolución de problemas. Actuar sobre un problema que sí puede modificarse. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "problem_solving",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_pleasant_events",
+    "priority": "normal",
+    "keywords": [
+      "habilidad acumular experiencias positivas a corto plazo"
+    ],
+    "patterns": [
+      "experiencias positivas",
+      "actividades agradables",
+      "acumular experiencias positivas a corto plazo"
+    ],
+    "responses": [
+      "Podemos practicar Acumular experiencias positivas a corto plazo. Incluir experiencias agradables en el día a día. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "pleasant_events",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_values_goals",
+    "priority": "normal",
+    "keywords": [
+      "habilidad acumular experiencias positivas a largo plazo"
+    ],
+    "patterns": [
+      "experiencias positivas a largo plazo",
+      "ejercicio de valores",
+      "valores y prioridades"
+    ],
+    "responses": [
+      "Podemos practicar Acumular experiencias positivas a largo plazo. Identificar valores y convertirlos en objetivos alcanzables. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "values_goals",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_mindful_emotions",
+    "priority": "normal",
+    "keywords": [
+      "habilidad atención plena a las emociones actuales"
+    ],
+    "patterns": [
+      "atencion plena a las emociones",
+      "mindfulness de emociones",
+      "ejercicio de aceptar emociones"
+    ],
+    "responses": [
+      "Podemos practicar Atención plena a las emociones actuales. Reconocer una emoción sin luchar contra ella ni actuar automáticamente. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "mindful_emotions",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_build_mastery",
+    "priority": "normal",
+    "keywords": [
+      "habilidad construir competencia"
+    ],
+    "patterns": [
+      "construir competencia",
+      "ejercicio de competencia",
+      "habilidad construir competencia"
+    ],
+    "responses": [
+      "Podemos practicar Construir competencia. Practicar actividades alcanzables que permitan aprender. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "build_mastery",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_cope_ahead",
+    "priority": "normal",
+    "keywords": [
+      "habilidad anticípate"
+    ],
+    "patterns": [
+      "habilidad anticipate",
+      "ensayo anticipado",
+      "quiero practicar anticipate"
+    ],
+    "responses": [
+      "Podemos practicar Anticípate. Preparar una respuesta para una situación futura difícil pero segura. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "cope_ahead",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_care_body",
+    "priority": "normal",
+    "keywords": [
+      "habilidad cuida tu mente cuidando tu cuerpo"
+    ],
+    "patterns": [
+      "cuida tu mente cuidando tu cuerpo",
+      "cuidar mi cuerpo",
+      "habilidad cuidar el cuerpo"
+    ],
+    "responses": [
+      "Podemos practicar Cuida tu mente cuidando tu cuerpo. Revisar necesidades básicas que pueden influir en el bienestar. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "care_body",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_clarify_goals",
+    "priority": "normal",
+    "keywords": [
+      "habilidad clarificar los objetivos"
+    ],
+    "patterns": [
+      "clarificar objetivos",
+      "objetivos interpersonales",
+      "ejercicio objetivos relacion"
+    ],
+    "responses": [
+      "Podemos practicar Clarificar los objetivos. Distinguir el objetivo, la relación y el autorrespeto. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "clarify_goals",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_dear_man",
+    "priority": "normal",
+    "keywords": [
+      "habilidad dear man"
+    ],
+    "patterns": [
+      "dear man",
+      "dearman",
+      "habilidad dear man",
+      "ejercicio dear man"
+    ],
+    "responses": [
+      "Podemos practicar DEAR MAN. Pedir algo o decir no de forma asertiva en una interacción segura. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "dear_man",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_aves",
+    "priority": "normal",
+    "keywords": [
+      "habilidad aves"
+    ],
+    "patterns": [
+      "habilidad aves",
+      "ejercicio aves"
+    ],
+    "responses": [
+      "Podemos practicar AVES. Cuidar una relación segura mediante escucha y respeto. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "aves",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_vida",
+    "priority": "normal",
+    "keywords": [
+      "habilidad vida"
+    ],
+    "patterns": [
+      "habilidad vida",
+      "ejercicio vida",
+      "vida dbt"
+    ],
+    "responses": [
+      "Podemos practicar VIDA. Mantener el autorrespeto en las relaciones. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "vida",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_evaluate_options",
+    "priority": "normal",
+    "keywords": [
+      "habilidad evalúa tus opciones"
+    ],
+    "patterns": [
+      "evalua tus opciones",
+      "evaluar opciones interpersonales",
+      "cuanto pedir o decir no"
+    ],
+    "responses": [
+      "Podemos practicar Evalúa tus opciones. Elegir cuánta firmeza usar al pedir o decir no. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "evaluate_options",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_fair_view",
+    "priority": "normal",
+    "keywords": [
+      "habilidad mirada justa"
+    ],
+    "patterns": [
+      "mirada justa",
+      "ejercicio de autoestima mirada justa",
+      "habilidad mirada justa"
+    ],
+    "responses": [
+      "Podemos practicar Mirada justa. Construir una valoración personal más equilibrada. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "fair_view",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_aaps",
+    "priority": "normal",
+    "keywords": [
+      "habilidad aaps: mejorar tu día a día"
+    ],
+    "patterns": [
+      "habilidad aaps",
+      "ejercicio aaps"
+    ],
+    "responses": [
+      "Podemos practicar AAPS: mejorar tu día a día. Reconocer una necesidad cotidiana y responder a ella. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "aaps",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_balance_frustration",
+    "priority": "normal",
+    "keywords": [
+      "habilidad equilibra la frustración"
+    ],
+    "patterns": [
+      "equilibrar la frustracion",
+      "equilibra la frustracion",
+      "ejercicio de frustracion"
+    ],
+    "responses": [
+      "Podemos practicar Equilibra la frustración. No abandonar todas las experiencias agradables cuando hay estrés. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "balance_frustration",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_beliefs",
+    "priority": "normal",
+    "keywords": [
+      "habilidad esquemas y creencias"
+    ],
+    "patterns": [
+      "esquemas y creencias",
+      "ejercicio de creencias",
+      "protocolo esquemas y creencias"
+    ],
+    "responses": [
+      "Podemos practicar Esquemas y creencias. Examinar una creencia personal y considerar alternativas. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "beliefs",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  }
+]

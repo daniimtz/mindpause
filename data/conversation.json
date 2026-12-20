@@ -1,0 +1,438 @@
+{
+  "greeting": {
+    "patterns": [
+      "hola",
+      "buenas",
+      "hey",
+      "ey",
+      "holi",
+      "buenos dias",
+      "que tal",
+      "buenas tardes"
+    ],
+    "opening": "Hola. ¿Cómo te encuentras hoy?",
+    "question": "¿Qué te gustaría hacer ahora?"
+  },
+  "thanks": {
+    "patterns": [
+      "gracias",
+      "muchas gracias",
+      "te lo agradezco",
+      "mil gracias"
+    ],
+    "opening": "De nada. No tienes que hacer nada más si no te apetece.",
+    "question": "¿Quieres seguir hablando o descansar?"
+  },
+  "positive": {
+    "patterns": [
+      "estoy mejor",
+      "me siento mejor",
+      "estoy bien",
+      "me encuentro mejor",
+      "ya estoy mas tranquilo",
+      "todo bien",
+      "estoy genial"
+    ],
+    "opening": "Me alegra que notes algo de alivio. No necesitas aprovecharlo para hacer más cosas.",
+    "question": "¿Qué crees que te ha ayudado?"
+  },
+  "anxiety": {
+    "patterns": [
+      "ansieda",
+      "ansiedd",
+      "ataque de ansiedad",
+      "ataque de panico",
+      "estoy atacado",
+      "me da ansiedad",
+      "no puedo con los nervios",
+      "estoy muy nervioso",
+      "tengo un nudo",
+      "angustia",
+      "me angustio",
+      "me pongo nervioso",
+      "me da miedo todo",
+      "estoy intranquilo"
+    ],
+    "opening": "La ansiedad puede resultar agotadora. Vamos despacio.",
+    "question": "¿Predominan las preocupaciones, las sensaciones físicas o ambas?"
+  },
+  "overstimulation": {
+    "patterns": [
+      "sobre estimulacion",
+      "hiper estimulacion",
+      "hiperestimulacion",
+      "sobreestimulado",
+      "mi cerebro no para",
+      "estoy saturado",
+      "muchos estimulos",
+      "mi cabeza va a mil",
+      "mi mente no se calla",
+      "demasiada informacion",
+      "me sobra el ruido",
+      "todo me satura",
+      "tengo la cabeza llena",
+      "no puedo con tanto ruido",
+      "demasiadas cosas a la vez",
+      "sobrecarga sensorial",
+      "me saturo",
+      "no puedo procesar mas",
+      "me abruma todo"
+    ],
+    "opening": "Suena a que estás recibiendo más estímulos de los que te resulta cómodo procesar. No hace falta resolver todo ahora.",
+    "question": "¿Viene más de los pensamientos, del entorno o de ambas cosas?"
+  },
+  "overthinking": {
+    "patterns": [
+      "sobrepienso",
+      "sobrepensar",
+      "pienso en exceso",
+      "le doy mil vueltas",
+      "analizo absolutamente todo",
+      "quiero entenderlo todo",
+      "mi mente busca explicaciones",
+      "no puedo dejar de analizar",
+      "mi cabeza va sola"
+    ],
+    "opening": "A veces seguir analizando se vuelve difícil de interrumpir, incluso cuando quieres descansar.",
+    "question": "¿Son ideas diferentes o una preocupación que vuelve?"
+  },
+  "rumination": {
+    "patterns": [
+      "rumiar",
+      "rumiando",
+      "pensamiento repetitivo",
+      "siempre pienso lo mismo",
+      "me quedo pensando en el pasado",
+      "no me saco eso de la cabeza",
+      "le estoy dando vueltas a lo mismo"
+    ],
+    "opening": "Parece que un pensamiento está ocupando mucho espacio. No tienes que resolverlo de inmediato.",
+    "question": "¿Qué tema vuelve una y otra vez?"
+  },
+  "disconnect": {
+    "patterns": [
+      "no logro desconectar",
+      "no descanso mentalmente",
+      "no se parar",
+      "no puedo dejar de aprender",
+      "no quiero parar de aprender",
+      "mi cerebro sigue activo",
+      "mi mente no para aunque quiera",
+      "no consigo apagar la cabeza"
+    ],
+    "opening": "Querer descansar y seguir teniendo ganas de aprender pueden coexistir.",
+    "question": "¿Qué suele ocurrir justo cuando intentas parar?"
+  },
+  "exhaustion": {
+    "patterns": [
+      "estoy agotado",
+      "estoy cansado",
+      "no tengo energia",
+      "estoy exhausto",
+      "no me quedan fuerzas",
+      "estoy reventado",
+      "cansancio mental",
+      "estoy quemado",
+      "estoy fundido"
+    ],
+    "opening": "Estar agotado no significa que hayas fallado. Podemos reducir las exigencias un momento.",
+    "question": "¿Notas cansancio mental, físico o ambos?"
+  },
+  "sadness": {
+    "patterns": [
+      "triste",
+      "llorando",
+      "me entran ganas de llorar",
+      "solo quiero llorar",
+      "me siento triste",
+      "me siento vacio",
+      "estoy de bajon",
+      "estoy deprimido",
+      "no disfruto de nada"
+    ],
+    "opening": "Siento que estés pasando por esto. Puedes llorar o hablar sin tener que justificarlo.",
+    "question": "¿Ha ocurrido algo concreto o llevas un tiempo sintiéndote así?"
+  },
+  "emotional_distress": {
+    "patterns": [
+      "fatal",
+      "mal",
+      "me siento horrible",
+      "estoy hecho mierda",
+      "estoy fatal",
+      "no me encuentro bien",
+      "estoy triste y mal",
+      "me siento como una mierda",
+      "me siento raro",
+      "estoy regular",
+      "me siento de la mierda"
+    ],
+    "opening": "Gracias por contármelo. No hace falta que tengas claro lo que te pasa.",
+    "question": "¿Se parece más a tristeza, ansiedad, enfado o a algo que no sabes nombrar?"
+  },
+  "anger": {
+    "patterns": [
+      "enfadado",
+      "rabia",
+      "odio",
+      "cabreado",
+      "estoy cabreado",
+      "estoy harto",
+      "me cabrea",
+      "me hierve la sangre",
+      "me enfada todo",
+      "me da muchisima rabia",
+      "me siento furioso"
+    ],
+    "opening": "Tiene sentido querer entender ese enfado. Sentirlo no te obliga a actuar sobre él.",
+    "question": "¿Va dirigido hacia ti, alguien más o una situación?"
+  },
+  "disgust": {
+    "patterns": [
+      "asco",
+      "repulsion",
+      "me repugna",
+      "me doy asco",
+      "siento asco de mi",
+      "me da asco todo"
+    ],
+    "opening": "El asco puede ser una sensación difícil de sostener.",
+    "question": "¿Qué es lo que te produce esa sensación?"
+  },
+  "guilt": {
+    "patterns": [
+      "culpa",
+      "me siento culpable",
+      "todo es culpa mia",
+      "me arrepiento",
+      "siento remordimientos",
+      "he decepcionado a alguien"
+    ],
+    "opening": "Parece que estás siendo muy exigente contigo por algo que ocurrió.",
+    "question": "¿Qué pasó y qué crees que era responsabilidad tuya?"
+  },
+  "frustration": {
+    "patterns": [
+      "frustrado",
+      "frustracion",
+      "nada me sale",
+      "no me sale nada",
+      "me desespera",
+      "me frustro",
+      "no consigo hacerlo",
+      "me cuesta mucho"
+    ],
+    "opening": "Resulta frustrante esforzarte y no obtener lo que esperabas.",
+    "question": "¿Qué estabas intentando conseguir?"
+  },
+  "work_stress": {
+    "patterns": [
+      "trabajo",
+      "curro",
+      "mi jefe me agobia",
+      "estres laboral",
+      "muchas tareas",
+      "me agobia trabajar",
+      "odio mi trabajo",
+      "no aguanto mi curro"
+    ],
+    "opening": "Parece que el trabajo ocupa mucha energía ahora mismo.",
+    "question": "¿Te pesan más las tareas, las relaciones o las exigencias?"
+  },
+  "academic_stress": {
+    "patterns": [
+      "escuela",
+      "instituto",
+      "insti",
+      "examen",
+      "examenes",
+      "estudiar",
+      "clase",
+      "deberes",
+      "suspender",
+      "me agobia el instituto",
+      "no quiero ir a clase",
+      "tengo examen manana",
+      "no entiendo el temario",
+      "me agobian las notas"
+    ],
+    "opening": "Los estudios pueden acumular mucha presión. Podemos separar lo urgente de lo que puede esperar.",
+    "question": "¿Qué te preocupa más: el examen, las tareas o lo que ocurre en clase?"
+  },
+  "interpersonal_conflict": {
+    "patterns": [
+      "discusion",
+      "discuti",
+      "he discutido",
+      "me he peleado",
+      "problemas con mi pareja",
+      "mi amigo no me habla",
+      "me han dejado de hablar",
+      "no me entienden",
+      "me siento rechazado",
+      "me dejaron en visto"
+    ],
+    "opening": "Las relaciones pueden remover muchas emociones.",
+    "question": "¿Qué ocurrió entre vosotros?"
+  },
+  "boundaries": {
+    "patterns": [
+      "poner limites",
+      "no puedo decir que no",
+      "decir no",
+      "me cuesta poner limites",
+      "no quiero decepcionar",
+      "me cuesta negarme",
+      "no respetan mis limites"
+    ],
+    "opening": "Tener necesidades y límites no te hace egoísta.",
+    "question": "¿En qué situación te cuesta poner un límite?"
+  },
+  "self_criticism": {
+    "patterns": [
+      "me odio",
+      "soy inutil",
+      "soy tonto",
+      "soy una mierda",
+      "soy un fracaso",
+      "no sirvo para nada",
+      "no valgo nada",
+      "soy un desastre",
+      "no soy suficiente",
+      "me desprecio"
+    ],
+    "opening": "Suena a que estás tratándote con mucha dureza. No voy a dar por cierta esa valoración.",
+    "question": "¿Qué ha pasado antes de que empezaras a hablarte así?"
+  },
+  "shame": {
+    "patterns": [
+      "verguenza",
+      "me siento ridiculo",
+      "me da mucha verguenza",
+      "me siento humillado",
+      "que pensaran de mi"
+    ],
+    "opening": "La vergüenza puede hacer que queramos escondernos.",
+    "question": "¿Hay algo concreto que haya desencadenado esa sensación?"
+  },
+  "indecision": {
+    "patterns": [
+      "no se que elegir",
+      "no se que decidir",
+      "no consigo decidir",
+      "estoy indeciso",
+      "tengo dudas",
+      "no se que hacer con mi vida"
+    ],
+    "opening": "No tienes que encontrar una decisión perfecta en este momento.",
+    "question": "¿Entre qué posibilidades estás dudando?"
+  },
+  "grief": {
+    "patterns": [
+      "duelo",
+      "he perdido a alguien",
+      "echo de menos",
+      "me han dejado",
+      "ha fallecido",
+      "se ha muerto mi",
+      "he perdido a un ser querido"
+    ],
+    "opening": "Lo siento. Una pérdida puede ser muy dolorosa y no hay un ritmo obligatorio para procesarla.",
+    "question": "¿Quieres contarme algo de la persona o de cómo te está afectando?"
+  },
+  "high_arousal": {
+    "patterns": [
+      "estoy alterado",
+      "mucha tension",
+      "estoy muy activado",
+      "no consigo calmarme",
+      "estoy acelerado"
+    ],
+    "opening": "Podemos ir más despacio. No tienes que obligarte a calmarte.",
+    "question": "¿Qué notas en este momento?"
+  },
+  "calm": {
+    "patterns": [
+      "quiero relajarme",
+      "quiero descansar",
+      "quiero calmarme",
+      "necesito una pausa",
+      "quiero estar tranquilo"
+    ],
+    "opening": "Podemos bajar el ritmo sin buscar ningún resultado.",
+    "question": "¿Prefieres hablar, un juego tranquilo o una habilidad suave?"
+  },
+  "breathing_exercise": {
+    "patterns": [
+      "respirar",
+      "respiracion tranquila",
+      "quiero respirar despacio",
+      "ejercicio de respiracion",
+      "quiero hacer respiracion"
+    ],
+    "opening": "Podemos consultar una práctica de respiración suave si estás respirando con normalidad y no tienes síntomas preocupantes.",
+    "question": "¿Te interesa conocer la habilidad o prefieres otra actividad?"
+  },
+  "loneliness": {
+    "patterns": [
+      "estoy solo",
+      "me siento solo",
+      "soledad",
+      "me siento muy solo",
+      "no tengo amigos",
+      "nadie me escucha",
+      "nadie me entiende",
+      "no tengo a nadie",
+      "me siento aislado"
+    ],
+    "opening": "Sentir que no tienes con quién compartirlo puede pesar muchísimo.",
+    "question": "¿Es la sensación de estar solo ahora o de no sentirte comprendido?"
+  },
+  "boredom": {
+    "patterns": [
+      "me aburro",
+      "estoy aburrido",
+      "aburrimiento",
+      "no tengo nada que hacer",
+      "necesito hacer algo",
+      "me cuesta estar sin hacer nada"
+    ],
+    "opening": "A veces estar sin estímulos resulta incómodo. No tienes que llenar cada momento.",
+    "question": "¿Te apetece una actividad tranquila o hablar de lo que te ronda?"
+  },
+  "sleep": {
+    "patterns": [
+      "no puedo dormir",
+      "no consigo dormir",
+      "insomnio",
+      "me cuesta conciliar el sueno",
+      "mi cabeza no me deja dormir",
+      "no he dormido"
+    ],
+    "opening": "Debe de ser difícil intentar descansar cuando sigues sintiéndote activo.",
+    "question": "¿Te mantienen despierto los pensamientos, el entorno u otra cosa?"
+  },
+  "eating_concern": {
+    "patterns": [
+      "quiero provocarme el vomito",
+      "quiero dejar de comer",
+      "no quiero comer para adelgazar",
+      "tengo miedo de comer",
+      "me siento culpable por comer",
+      "me da miedo engordar"
+    ],
+    "opening": "Gracias por contarlo. No voy a recomendarte restringir la comida ni provocarte el vómito. Puedes pedir apoyo a un profesional o a alguien de confianza.",
+    "question": "¿Qué emoción o preocupación aparece alrededor de comer?"
+  },
+  "uncertainty": {
+    "patterns": [
+      "no se",
+      "ni idea",
+      "no lo se",
+      "no sabria decirte",
+      "no entiendo que me pasa"
+    ],
+    "opening": "No tienes que saberlo todavía. Podemos empezar con algo muy sencillo.",
+    "question": "¿Prefieres describir cómo estás ahora o hacer algo tranquilo?"
+  }
+}

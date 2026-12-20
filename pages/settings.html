@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- MindPause PWA -->
+    <meta charset="utf-8">
+    <meta name="format-detection" content="telephone=no, email=no, address=no">
+    <meta name="theme-color" content="#141b1a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <link rel="manifest" href="../manifest.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/pwa/icon-180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../assets/pwa/icon-192.png">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+    <script defer src="../pwa-register.js"></script>
+<!-- Fin MindPause PWA -->
+
+    
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Ajustes | MindPause</title>
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/settings.css">
+
+    <script src="../js/main.js" defer></script>
+    <script src="../js/settings.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="../index.html" class="back-link"
+               aria-label="Volver">←</a>
+
+            <h1 class="page-title">Ajustes</h1>
+
+        </div>
+    </header>
+
+    <main class="container settings-layout">
+
+        <h2 class="section-label">Apariencia</h2>
+
+        <section class="card settings-card">
+
+            <h3>Tema</h3>
+
+            <div class="theme-options">
+
+                <button class="theme-option forest"
+                        data-theme="forest"
+                        aria-pressed="false">
+                    <span class="theme-preview"></span>
+                    Bosque
+                </button>
+
+                <button class="theme-option ocean"
+                        data-theme="ocean"
+                        aria-pressed="false">
+                    <span class="theme-preview"></span>
+                    Océano
+                </button>
+
+                <button class="theme-option graphite"
+                        data-theme="graphite"
+                        aria-pressed="false">
+                    <span class="theme-preview"></span>
+                    Grafito
+                </button>
+
+            </div>
+
+            <div class="setting-row">
+
+                <label for="font-size">
+                    Tamaño del texto
+                </label>
+
+                <select id="font-size">
+                    <option value="normal">Normal</option>
+                    <option value="large">Grande</option>
+                </select>
+
+            </div>
+
+        </section>
+
+        <h2 class="section-label">Accesibilidad</h2>
+
+        <section class="card settings-card">
+
+            <label class="setting-row">
+
+                <span>Reducir movimiento</span>
+
+                <input type="checkbox"
+                       id="reduce-motion">
+
+            </label>
+
+            <p class="muted">
+                Reduce las animaciones y transiciones.
+            </p>
+
+        </section>
+
+        <h2 class="section-label">Información</h2>
+
+        <section class="card settings-card">
+
+            <h3>MindPause</h3>
+
+            <p>Versión 0.1.0</p>
+
+            <p class="muted">
+                Sin publicidad ni seguimiento.
+            </p>
+
+        </section>
+
+        <button id="reset-settings"
+                class="secondary-button">
+            Restablecer ajustes
+        </button>
+
+        <p id="settings-status"
+           class="muted"
+           role="status"></p>
+
+    </main>
+
+</body>
+</html>

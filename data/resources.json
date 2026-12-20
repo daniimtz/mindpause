@@ -1,0 +1,14 @@
+{
+  "suicide_support": {
+    "name": "Línea 024",
+    "phone": "024",
+    "description": "Apoyo ante pensamientos suicidas o preocupación por conducta suicida. Gratuito, confidencial y disponible 24 horas.",
+    "country": "ES"
+  },
+  "emergency": {
+    "name": "Emergencias",
+    "phone": "112",
+    "description": "Peligro inmediato o emergencia médica. Disponible 24 horas.",
+    "country": "ES"
+  }
+}

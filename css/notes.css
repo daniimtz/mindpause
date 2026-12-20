@@ -1,0 +1,59 @@
+
+.notes-layout {
+    display: flex;
+    flex-direction: column;
+
+    gap: 18px;
+    max-width: 850px;
+}
+
+.notes-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.notes-header h2 {
+    font-size: 1.1rem;
+}
+
+#notes-editor {
+    width: 100%;
+    min-height: 45dvh;
+
+    background: var(--surface);
+    color: var(--text);
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+
+    padding: 24px;
+
+    font-size: 1rem;
+    line-height: 1.8;
+
+    resize: vertical;
+}
+
+#notes-editor::placeholder {
+    color: var(--text-muted);
+}
+
+.notes-toolbar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#word-count {
+    margin-right: auto;
+
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.privacy-note,
+#save-status {
+    font-size: 0.8rem;
+}

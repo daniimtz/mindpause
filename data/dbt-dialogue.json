@@ -1,0 +1,608 @@
+{
+  "wise_mind": [
+    {
+      "question": "¿Qué te pide hacer la emoción?",
+      "help": "Por ejemplo, apartarte, hablar o esperar."
+    },
+    {
+      "question": "¿Qué sabes con certeza?",
+      "help": "Algo que hayas observado, no una suposición."
+    },
+    {
+      "question": "¿Qué acción pequeña tiene en cuenta ambas cosas?",
+      "help": "Puedes esperar antes de decidir."
+    }
+  ],
+  "observe": [
+    {
+      "question": "¿Qué objeto has elegido?",
+      "help": "Una taza, una piedra o una prenda."
+    },
+    {
+      "question": "¿Qué característica notas?",
+      "help": "Un color, una forma o una textura."
+    },
+    {
+      "question": "¿Cómo te ha ido al volver la atención al objeto?",
+      "help": "Puede haberte costado; no pasa nada."
+    }
+  ],
+  "describe": [
+    {
+      "question": "¿Qué pasó, sin interpretarlo?",
+      "help": "Cuenta algo que se pudiera grabar en vídeo."
+    },
+    {
+      "question": "¿Qué emoción notas?",
+      "help": "Tristeza, rabia, miedo o una mezcla."
+    },
+    {
+      "question": "¿Qué parte es un hecho y qué parte es un pensamiento?",
+      "help": "Hecho: no respondió. Pensamiento: no le importo."
+    }
+  ],
+  "participate": [
+    {
+      "question": "¿Qué actividad eliges?",
+      "help": "Dibujar, ordenar unas cartas o jugar."
+    },
+    {
+      "question": "¿Cómo va la actividad?",
+      "help": "No hace falta que lo hagas bien."
+    },
+    {
+      "question": "¿Qué notas cuando vuelves a la actividad?",
+      "help": "También vale decir que te distraes."
+    }
+  ],
+  "nonjudgment": [
+    {
+      "question": "¿Qué valoración te has hecho?",
+      "help": "Por ejemplo, «lo hago fatal»."
+    },
+    {
+      "question": "¿Puedes reconocerla como un juicio?",
+      "help": "Puedes decir «estoy teniendo el pensamiento de que…». "
+    },
+    {
+      "question": "¿Cómo lo describirías con hechos y emociones?",
+      "help": "Por ejemplo, me equivoqué y siento frustración."
+    }
+  ],
+  "one_thing": [
+    {
+      "question": "¿Qué única actividad pequeña eliges?",
+      "help": "Beber agua, ordenar algo o mirar un objeto."
+    },
+    {
+      "question": "¿Qué puedes dejar para más tarde?",
+      "help": "Una tarea que no sea urgente."
+    },
+    {
+      "question": "¿Cómo te va al volver a esa única actividad?",
+      "help": "No es necesario dejar la mente en blanco."
+    }
+  ],
+  "effectiveness": [
+    {
+      "question": "¿Qué quieres conseguir?",
+      "help": "Un objetivo pequeño, concreto y seguro."
+    },
+    {
+      "question": "¿Lo que haces ahora te ayuda con ese objetivo?",
+      "help": "Piensa en el resultado, no en juzgarte."
+    },
+    {
+      "question": "¿Qué alternativa sería útil y respetuosa?",
+      "help": "Puede ser esperar, pedir ayuda o cambiar de estrategia."
+    }
+  ],
+  "stop": [
+    {
+      "question": "¿Has podido hacer una pausa?",
+      "help": "Si no, puedes intentar apartar el foco sin ponerte en peligro."
+    },
+    {
+      "question": "¿Puedes tomar distancia de la situación?",
+      "help": "Solo si hacerlo es seguro."
+    },
+    {
+      "question": "¿Qué notas dentro y fuera de ti?",
+      "help": "Una emoción, un impulso y algún hecho."
+    },
+    {
+      "question": "¿Qué paso seguro podrías dar?",
+      "help": "Pedir apoyo, esperar o salir de un lugar incómodo."
+    }
+  ],
+  "pros_cons": [
+    {
+      "question": "¿Qué decisión segura tienes delante?",
+      "help": "Por ejemplo, hacer una tarea hoy o mañana."
+    },
+    {
+      "question": "¿Cuáles son tus dos opciones?",
+      "help": "Dos alternativas que no impliquen daño."
+    },
+    {
+      "question": "¿Qué ventajas y desventajas tiene cada una?",
+      "help": "Piensa en el corto y el largo plazo."
+    },
+    {
+      "question": "¿Cuál cuida mejor tus necesidades y objetivos?",
+      "help": "No tienes que resolverlo todo hoy."
+    }
+  ],
+  "tipp": [
+    {
+      "question": "¿Quieres explorar una opción suave o solo conocer la habilidad?",
+      "help": "Puedes aprender sin practicar."
+    },
+    {
+      "question": "¿Qué opción suave te interesa, si te encuentras físicamente bien?",
+      "help": "Respiración sin forzar o relajación suave; también puedes omitirlas."
+    },
+    {
+      "question": "¿Hay algo que quieras consultar con tu equipo?",
+      "help": "Las variantes intensas requieren asesoramiento profesional."
+    }
+  ],
+  "paced_breathing": [
+    {
+      "question": "¿Te resulta cómoda la postura?",
+      "help": "No es necesario cambiar tu forma de sentarte."
+    },
+    {
+      "question": "¿Puedes respirar con normalidad y comodidad?",
+      "help": "No fuerces ni retengas el aire; si hay malestar, para."
+    },
+    {
+      "question": "¿Te resulta natural o prefieres tu respiración habitual?",
+      "help": "No tienes que alargar la salida del aire."
+    },
+    {
+      "question": "¿Cómo te encuentras ahora?",
+      "help": "Puedes decir que no has notado ningún cambio."
+    }
+  ],
+  "paired_relaxation": [
+    {
+      "question": "¿Qué zona no dolorida has elegido?",
+      "help": "Solo una zona que esté cómoda."
+    },
+    {
+      "question": "¿La tensión ligera te resulta cómoda?",
+      "help": "No fuerces ni mantengas el aire."
+    },
+    {
+      "question": "¿Qué notas al soltar la tensión?",
+      "help": "Si molesta, deja el ejercicio."
+    }
+  ],
+  "accepts": [
+    {
+      "question": "¿Qué actividad tolerable eliges?",
+      "help": "Un juego tranquilo, leer o hablar."
+    },
+    {
+      "question": "¿Cómo te está resultando?",
+      "help": "No necesitas un resultado ni un tiempo concreto."
+    },
+    {
+      "question": "¿Qué necesitas después?",
+      "help": "Retomar algo, pedir apoyo o parar."
+    }
+  ],
+  "five_senses": [
+    {
+      "question": "¿Qué sentido te apetece usar?",
+      "help": "Vista, oído, tacto, olfato o gusto; uno basta."
+    },
+    {
+      "question": "¿Qué estímulo suave has elegido?",
+      "help": "Una tela agradable, una imagen o un sonido suave."
+    },
+    {
+      "question": "¿Qué notas al prestarle atención?",
+      "help": "Si te molesta, cambia o déjalo."
+    }
+  ],
+  "improve": [
+    {
+      "question": "¿Cuál de las opciones te apetece?",
+      "help": "Un descanso o una frase de aliento realista, por ejemplo."
+    },
+    {
+      "question": "¿Cómo te está resultando esa opción?",
+      "help": "A tu ritmo, sin exigirte sentirte bien."
+    },
+    {
+      "question": "¿El momento ha cambiado en algo?",
+      "help": "Mejor, igual o peor son respuestas válidas."
+    }
+  ],
+  "radical_acceptance": [
+    {
+      "question": "¿Qué hecho concreto no puedes cambiar ahora?",
+      "help": "Algo ocurrido, no una etiqueta sobre ti."
+    },
+    {
+      "question": "¿Qué diferencia ves entre reconocerlo y aprobarlo?",
+      "help": "Reconocer no significa justificar."
+    },
+    {
+      "question": "¿Qué emoción notas y qué opción segura te queda?",
+      "help": "Pedir ayuda, poner un límite o darte un descanso."
+    }
+  ],
+  "turning_mind": [
+    {
+      "question": "¿Qué hecho te cuesta reconocer?",
+      "help": "Algo que haya ocurrido y no puedas deshacer."
+    },
+    {
+      "question": "¿Puedes reconocerlo sin estar de acuerdo?",
+      "help": "No implica resignarte ante un abuso."
+    },
+    {
+      "question": "¿Qué respuesta te ayudaría cuando vuelva esa resistencia?",
+      "help": "Una acción pequeña o pedir apoyo."
+    }
+  ],
+  "willingness": [
+    {
+      "question": "¿Qué respuesta sientes que es la única posible?",
+      "help": "No necesitas cambiarla todavía."
+    },
+    {
+      "question": "¿Qué necesidad o emoción hay detrás?",
+      "help": "Por ejemplo, miedo o necesidad de descanso."
+    },
+    {
+      "question": "¿Qué alternativa respetaría tus límites?",
+      "help": "También puedes no decidir ahora."
+    }
+  ],
+  "half_smile": [
+    {
+      "question": "¿Te resulta cómoda tu postura?",
+      "help": "No tienes que forzarla."
+    },
+    {
+      "question": "¿Te apetece probarlo o prefieres omitirlo?",
+      "help": "No tienes que sonreír."
+    },
+    {
+      "question": "¿Cómo se sienten tus manos?",
+      "help": "Déjalas en la postura que te resulte cómoda."
+    }
+  ],
+  "mindful_thoughts": [
+    {
+      "question": "¿Qué pensamiento has notado?",
+      "help": "Puedes nombrarlo brevemente, sin desmenuzarlo."
+    },
+    {
+      "question": "¿Puedes distinguirlo de los hechos?",
+      "help": "«Estoy teniendo el pensamiento de que…»."
+    },
+    {
+      "question": "¿Cómo te va al volver a algo externo?",
+      "help": "Una textura o un objeto cercano."
+    }
+  ],
+  "label_emotions": [
+    {
+      "question": "¿Qué ocurrió antes del malestar?",
+      "help": "Una situación o cambio que recuerdes."
+    },
+    {
+      "question": "¿Qué emoción e interpretación aparecieron?",
+      "help": "Puede haber más de una emoción."
+    },
+    {
+      "question": "¿Qué impulso notaste?",
+      "help": "No tienes que actuar sobre ese impulso."
+    }
+  ],
+  "check_facts": [
+    {
+      "question": "¿Qué emoción quieres entender?",
+      "help": "Miedo, tristeza, rabia u otra."
+    },
+    {
+      "question": "¿Qué sucedió de forma observable?",
+      "help": "Solo lo que sabes que pasó."
+    },
+    {
+      "question": "¿Qué interpretación le diste y qué otra explicación podría existir?",
+      "help": "No es negar lo ocurrido."
+    },
+    {
+      "question": "¿Hay un peligro real o un problema que necesites atender?",
+      "help": "Si hay acoso, busca apoyo y protección."
+    }
+  ],
+  "opposite_action": [
+    {
+      "question": "¿Qué emoción e impulso notas?",
+      "help": "Puedes nombrarlos sin actuar."
+    },
+    {
+      "question": "¿Qué hechos conoces? ¿Hay una amenaza real?",
+      "help": "Si hay peligro, prioriza seguridad."
+    },
+    {
+      "question": "¿Qué alternativa pequeña y segura te serviría?",
+      "help": "No te obligues a acercarte a algo que te hace daño."
+    },
+    {
+      "question": "¿Cómo te ha resultado?",
+      "help": "No necesita desaparecer la emoción."
+    }
+  ],
+  "problem_solving": [
+    {
+      "question": "¿Cuál es el problema concreto?",
+      "help": "Una situación que pueda modificarse."
+    },
+    {
+      "question": "¿Qué resultado realista quieres?",
+      "help": "Un objetivo pequeño."
+    },
+    {
+      "question": "¿Qué soluciones seguras se te ocurren?",
+      "help": "Pedir ayuda o dividir una tarea."
+    },
+    {
+      "question": "¿Qué primer paso podrías dar?",
+      "help": "También vale decidirlo para más tarde."
+    }
+  ],
+  "pleasant_events": [
+    {
+      "question": "¿Qué actividad te resulta agradable?",
+      "help": "Algo pequeño al alcance de hoy."
+    },
+    {
+      "question": "¿Cuándo podrías hacerla sin presión?",
+      "help": "No es otra obligación."
+    },
+    {
+      "question": "¿Cómo te ha ido o cómo te gustaría hacerlo?",
+      "help": "Sin evaluar el rendimiento."
+    }
+  ],
+  "values_goals": [
+    {
+      "question": "¿Qué valor es importante para ti?",
+      "help": "Amistad, autonomía, aprendizaje o cuidado."
+    },
+    {
+      "question": "¿Qué meta se relaciona con ese valor?",
+      "help": "Que sea alcanzable y propia."
+    },
+    {
+      "question": "¿Qué primer paso pequeño puedes elegir?",
+      "help": "No hace falta hacer mucho hoy."
+    }
+  ],
+  "mindful_emotions": [
+    {
+      "question": "¿Qué emoción notas?",
+      "help": "Si no sabes, puedes decir «malestar»."
+    },
+    {
+      "question": "¿Cómo la notas sin intensificarla?",
+      "help": "Si te incomoda, vuelve a algo externo."
+    },
+    {
+      "question": "¿Puedes dejar que esté ahí sin actuar?",
+      "help": "No tienes que hacer que desaparezca."
+    }
+  ],
+  "build_mastery": [
+    {
+      "question": "¿Qué tarea pequeña eliges?",
+      "help": "Una actividad que puedas intentar sin presión."
+    },
+    {
+      "question": "¿Cómo podrías hacerla más sencilla?",
+      "help": "Divide la tarea en un primer paso."
+    },
+    {
+      "question": "¿Qué has aprendido o qué te gustaría aprender?",
+      "help": "Tu valor no depende del resultado."
+    }
+  ],
+  "cope_ahead": [
+    {
+      "question": "¿Qué situación futura segura te preocupa?",
+      "help": "Por ejemplo, una conversación o clase."
+    },
+    {
+      "question": "¿Qué apoyo o habilidad podrías utilizar?",
+      "help": "Pedir una pausa, hablar con alguien."
+    },
+    {
+      "question": "¿Qué respuesta concreta prepararías?",
+      "help": "Un plan breve y flexible, no un ensayo de catástrofes."
+    }
+  ],
+  "care_body": [
+    {
+      "question": "¿Qué necesidad básica notas?",
+      "help": "Descanso, comodidad física o una comida habitual."
+    },
+    {
+      "question": "¿Qué ajuste seguro podrías hacer?",
+      "help": "Dar una pausa o pedir ayuda si lo necesitas."
+    },
+    {
+      "question": "¿Necesitas hablar con un profesional sobre alguna duda física?",
+      "help": "No hace falta responder información médica privada."
+    }
+  ],
+  "clarify_goals": [
+    {
+      "question": "¿Qué resultado quieres obtener?",
+      "help": "Algo concreto."
+    },
+    {
+      "question": "¿Qué relación quieres cuidar, si es segura?",
+      "help": "No debes mantener una relación dañina."
+    },
+    {
+      "question": "¿Qué límite o valor quieres respetar?",
+      "help": "Por ejemplo, tu necesidad de descansar."
+    },
+    {
+      "question": "¿Qué objetivo es prioritario ahora?",
+      "help": "Resultado, relación o autorrespeto."
+    }
+  ],
+  "dear_man": [
+    {
+      "question": "¿Qué hecho concreto quieres describir?",
+      "help": "Sin insultos ni interpretaciones."
+    },
+    {
+      "question": "¿Qué sentimiento u opinión quieres expresar?",
+      "help": "Puedes empezar por «me siento…». "
+    },
+    {
+      "question": "¿Qué petición o límite quieres comunicar?",
+      "help": "Una frase concreta y respetuosa."
+    },
+    {
+      "question": "¿Qué beneficio tendría tu petición?",
+      "help": "Para ti o para la relación, sin manipular."
+    },
+    {
+      "question": "¿Cómo recordarías tu objetivo si cambian de tema?",
+      "help": "Repetir la petición con calma, si es seguro."
+    },
+    {
+      "question": "¿Cómo te gustaría expresar la frase?",
+      "help": "Con claridad, sin forzarte."
+    },
+    {
+      "question": "¿Hay una alternativa aceptable si no es posible?",
+      "help": "No tienes que negociar un límite de seguridad."
+    }
+  ],
+  "aves": [
+    {
+      "question": "¿Cómo puedes escuchar con interés?",
+      "help": "Si la interacción es segura."
+    },
+    {
+      "question": "¿Qué parte de la otra perspectiva puedes reconocer?",
+      "help": "Comprender no es dar la razón."
+    },
+    {
+      "question": "¿Cómo dirías tu punto de vista con respeto?",
+      "help": "Sin renunciar a lo que necesitas."
+    },
+    {
+      "question": "¿Qué gesto amable sería apropiado?",
+      "help": "No tienes obligación de agradar."
+    }
+  ],
+  "vida": [
+    {
+      "question": "¿Qué valor quieres respetar?",
+      "help": "Honestidad, respeto o autonomía."
+    },
+    {
+      "question": "¿Cómo sería una valoración justa para ambos?",
+      "help": "Sin minimizar tus necesidades."
+    },
+    {
+      "question": "¿Hay un límite por el que no necesitas disculparte?",
+      "help": "Poner límites no te hace mala persona."
+    },
+    {
+      "question": "¿Cómo comunicarías ese límite con sinceridad?",
+      "help": "Una frase clara y segura."
+    }
+  ],
+  "evaluate_options": [
+    {
+      "question": "¿Qué necesitas y qué límites hay?",
+      "help": "Incluye la seguridad y los derechos de ambos."
+    },
+    {
+      "question": "¿Qué consecuencias tendría cada opción?",
+      "help": "Sin asumir lo que piensa la otra persona."
+    },
+    {
+      "question": "¿Qué petición o negativa te parece apropiada?",
+      "help": "No es preciso presionar ni ceder de más."
+    }
+  ],
+  "fair_view": [
+    {
+      "question": "¿Cómo tratarías a alguien querido en tu situación?",
+      "help": "Como si fuera un amigo."
+    },
+    {
+      "question": "¿Usas el mismo criterio contigo?",
+      "help": "Puedes notar una diferencia sin juzgarla."
+    },
+    {
+      "question": "¿Qué aspecto puedes valorar de forma justa?",
+      "help": "Algo concreto, no un elogio obligatorio."
+    }
+  ],
+  "aaps": [
+    {
+      "question": "¿Qué necesidad o sensación notas?",
+      "help": "Una pausa, silencio, comodidad."
+    },
+    {
+      "question": "¿Cómo podrías reconocer esa necesidad sin juzgarte?",
+      "help": "Es válido necesitar un descanso."
+    },
+    {
+      "question": "¿Qué alternativa pequeña y segura puedes probar?",
+      "help": "Bajar estímulos o cambiar de actividad."
+    },
+    {
+      "question": "¿Qué opción te ha resultado más tolerable?",
+      "help": "Puede que ninguna; está bien parar."
+    }
+  ],
+  "balance_frustration": [
+    {
+      "question": "¿Qué te ha frustrado últimamente?",
+      "help": "Una situación concreta."
+    },
+    {
+      "question": "¿Qué actividad agradable has dejado de hacer?",
+      "help": "Si no hay ninguna, dilo."
+    },
+    {
+      "question": "¿Qué opción podrías recuperar sin presión?",
+      "help": "Un rato pequeño, no una obligación."
+    }
+  ],
+  "beliefs": [
+    {
+      "question": "¿Qué creencia te hace sufrir?",
+      "help": "Una frase que aparezca en tu mente."
+    },
+    {
+      "question": "¿Qué alternativa realista se te ocurre?",
+      "help": "No tiene que ser una frase positiva."
+    },
+    {
+      "question": "¿Qué hechos apoyan cada interpretación?",
+      "help": "No niegues experiencias reales de abuso."
+    },
+    {
+      "question": "¿Qué pequeño paso seguro probarías?",
+      "help": "También puedes dejarlo para otra ocasión."
+    }
+  ]
+}

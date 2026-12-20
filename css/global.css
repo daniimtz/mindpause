@@ -1,0 +1,583 @@
+
+/* ========================================
+   1. VARIABLES GLOBALES
+   ======================================== */
+
+:root {
+    color-scheme: dark;
+
+    --bg: #141b1a;
+    --surface: #202b29;
+    --primary: #b4d7c3;
+    --secondary: #b2c6e0;
+    --text: #e5eee8;
+    --text-muted: #9bafa5;
+    --border: #30423b;
+
+    --games-bg: #22332d;
+    --assistant-bg: #242f3b;
+    --calm-bg: #28352e;
+    --notes-bg: #202b29;
+
+    --radius: 22px;
+    --spacing: 20px;
+    --max-width: 1100px;
+    --nav-height: 76px;
+}
+
+
+/* ========================================
+   2. RESET Y ESTILOS GENERALES
+   ======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100dvh;
+    background: var(--bg);
+    color: var(--text);
+
+    font-family: system-ui, -apple-system,
+                 BlinkMacSystemFont, sans-serif;
+
+    line-height: 1.5;
+
+    padding-bottom: calc(
+        var(--nav-height) + 30px
+        + env(safe-area-inset-bottom, 0px)
+    );
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+svg {
+    display: block;
+}
+
+.container {
+    width: 100%;
+    max-width: var(--max-width);
+    margin-inline: auto;
+    padding: var(--spacing);
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 600;
+}
+
+.muted {
+    color: var(--text-muted);
+}
+
+
+/* ========================================
+   3. CABECERA
+   ======================================== */
+
+.header {
+    border-bottom: 1px solid var(--border);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 1.7rem;
+    font-weight: 650;
+    letter-spacing: -1.5px;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.icon-button {
+    width: 42px;
+    height: 42px;
+
+    display: grid;
+    place-items: center;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    color: var(--primary);
+}
+
+.icon-button svg {
+    width: 22px;
+    height: 22px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* ========================================
+   4. BENTO GRID
+   ======================================== */
+
+.bento-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    grid-auto-rows: minmax(180px, auto);
+
+    gap: 16px;
+}
+
+
+/* ========================================
+   5. TARJETAS REUTILIZABLES
+   ======================================== */
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    min-width: 0;
+    padding: 24px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+
+    transition:
+        transform 180ms ease,
+        border-color 180ms ease,
+        filter 180ms ease;
+}
+
+.card-content {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.card h2 {
+    font-size: 1.2rem;
+    letter-spacing: -0.4px;
+    overflow-wrap: anywhere;
+}
+
+.card p {
+    margin-top: 5px;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.card-icon {
+    width: 36px;
+    height: 36px;
+
+    margin-bottom: 24px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+
+    color: var(--primary);
+}
+
+.arrow {
+    flex-shrink: 0;
+    color: var(--primary);
+    font-size: 1.4rem;
+}
+
+@media (hover: hover) {
+    .card:hover {
+        transform: translateY(-3px);
+        border-color: var(--primary);
+        filter: brightness(1.06);
+    }
+}
+
+.card:active {
+    transform: scale(0.985);
+}
+
+
+/* ========================================
+   6. TARJETAS ESPECÍFICAS
+   ======================================== */
+
+.card-games {
+    grid-column: span 2;
+    background: var(--games-bg);
+    min-height: 280px;
+}
+
+.card-games h2 {
+    font-size: 1.6rem;
+}
+
+.card-assistant {
+    background: var(--assistant-bg);
+}
+
+.card-assistant .card-icon,
+.card-assistant .arrow {
+    color: var(--secondary);
+}
+
+.card-calm {
+    background: var(--calm-bg);
+}
+
+.card-notes {
+    grid-column: span 2;
+
+    background: var(--notes-bg);
+
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+
+    min-height: 110px;
+}
+
+.card-notes .card-icon {
+    margin-bottom: 0;
+    flex-shrink: 0;
+}
+
+.card-notes .card-content {
+    flex: 1;
+}
+
+
+/* ========================================
+   7. ILUSTRACIÓN SVG DE JUEGOS
+   ======================================== */
+
+.game-preview {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex: 1;
+    padding: 10px 0 25px;
+}
+
+.game-preview svg {
+    width: 100%;
+    max-width: 420px;
+}
+
+.graph-lines {
+    stroke: var(--primary);
+    stroke-width: 1.4;
+    opacity: 0.45;
+}
+
+.graph-nodes {
+    fill: var(--primary);
+}
+
+
+/* ========================================
+   8. NAVEGACIÓN INFERIOR
+   ======================================== */
+
+.navigation {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    z-index: 100;
+
+    background: var(--bg);
+    border-top: 1px solid var(--border);
+
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.navigation-content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    min-height: var(--nav-height);
+    max-width: var(--max-width);
+
+    margin-inline: auto;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 6px;
+    padding: 12px 4px;
+
+    color: var(--text-muted);
+    font-size: 0.75rem;
+
+    transition: color 180ms ease;
+}
+
+.nav-item svg {
+    width: 23px;
+    height: 23px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.nav-item.active {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.nav-item:hover {
+    color: var(--primary);
+}
+
+
+/* ========================================
+   9. GRID GENÉRICO PARA FUTUROS JUEGOS
+   ======================================== */
+
+.grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+
+    gap: 16px;
+}
+
+
+/* ========================================
+   10. RESPONSIVE DESIGN
+   ======================================== */
+
+@media (min-width: 768px) {
+
+    :root {
+        --spacing: 32px;
+    }
+
+    .bento-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-auto-rows: minmax(190px, auto);
+        gap: 20px;
+    }
+
+    .card-games {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+
+    .card-assistant,
+    .card-calm {
+        grid-column: span 1;
+    }
+
+    .card-notes {
+        grid-column: span 2;
+    }
+
+    .card {
+        padding: 28px;
+    }
+
+    .card-games h2 {
+        font-size: 2rem;
+    }
+
+    .logo {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 360px) {
+
+    :root {
+        --spacing: 12px;
+    }
+
+    .bento-grid {
+        gap: 10px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    .card h2 {
+        font-size: 1rem;
+    }
+
+    .card p {
+        font-size: 0.8rem;
+    }
+
+    .card-notes {
+        gap: 12px;
+    }
+}
+
+
+/* ========================================
+   11. ACCESIBILIDAD
+   ======================================== */
+
+:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .card:hover,
+    .card:active {
+        transform: none;
+    }
+}
+
+/* ========================================
+   12. COMPONENTES COMPARTIDOS
+   ======================================== */
+
+.page-title {
+    flex: 1;
+    margin-left: 20px;
+
+    font-size: 1.3rem;
+}
+
+.back-link {
+    display: grid;
+    place-items: center;
+
+    width: 42px;
+    height: 42px;
+
+    background: var(--surface);
+    color: var(--primary);
+
+    border-radius: 12px;
+
+    font-size: 1.4rem;
+}
+
+.primary-button {
+    background: var(--primary);
+    color: var(--bg);
+
+    border: none;
+    border-radius: 12px;
+
+    padding: 14px 22px;
+    font-weight: 600;
+}
+
+.secondary-button {
+    background: var(--surface);
+    color: var(--text);
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    padding: 10px 16px;
+}
+
+
+/* ========================================
+   13. TEMAS
+   ======================================== */
+
+:root[data-theme="ocean"] {
+    --bg: #141c28;
+    --surface: #202c3b;
+    --primary: #b2c6e0;
+    --secondary: #a7d4d8;
+    --text: #e4eaf3;
+    --text-muted: #9cacc1;
+    --border: #35465d;
+
+    --games-bg: #24364c;
+    --assistant-bg: #253d44;
+    --calm-bg: #28374a;
+    --notes-bg: #202c3b;
+}
+
+:root[data-theme="graphite"] {
+    --bg: #171717;
+    --surface: #242424;
+    --primary: #cccccc;
+    --secondary: #bcbcbc;
+    --text: #eeeeee;
+    --text-muted: #aaaaaa;
+    --border: #404040;
+
+    --games-bg: #292929;
+    --assistant-bg: #303030;
+    --calm-bg: #272727;
+    --notes-bg: #242424;
+}
+
+
+/* ========================================
+   14. ACCESIBILIDAD PERSONALIZADA
+   ======================================== */
+
+:root[data-font-size="large"] {
+    font-size: 19px;
+}
+
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+    animation: none !important;
+    transition: none !important;
+}
+
+.reduce-motion .breathing-circle {
+    transform: none !important;
+}

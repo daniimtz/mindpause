@@ -1,0 +1,38 @@
+[
+  {
+    "id": "untangle",
+    "name": "Untangle",
+    "description": "Desenreda las conexiones.",
+    "category": "logic",
+    "icon": "⌘",
+    "path": "../games/untangle/index.html",
+    "available": true
+  },
+  {
+    "id": "sudoku",
+    "name": "Sudoku",
+    "description": "Completa el tablero.",
+    "category": "numeric",
+    "icon": "▦",
+    "path": "../games/sudoku/index.html",
+    "available": true
+  },
+  {
+    "id": "nonograms",
+    "name": "Nonogramas",
+    "description": "Descubre imágenes ocultas.",
+    "category": "visual",
+    "icon": "▩",
+    "path": "../games/nonograms/index.html",
+    "available": true
+  },
+  {
+    "id": "net",
+    "name": "Net",
+    "description": "Conecta todas las piezas.",
+    "category": "logic",
+    "icon": "⊞",
+    "path": "../games/net/index.html",
+    "available": true
+  }
+]

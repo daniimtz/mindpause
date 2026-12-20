@@ -1,0 +1,1788 @@
+{
+  "schemaVersion": 1,
+  "language": "es-ES",
+  "status": "draft_requires_engine_and_clinical_review",
+  "source": {
+    "title": "Entrenamiento en habilidades DBT — Terapia de grupo",
+    "authors": [
+      "-"
+    ],
+    "date": "2025-06-01",
+    "file": "Terapia TLP.pdf",
+    "pageCount": 156,
+    "note": "Selección y adaptación de ejercicios para MindPause; no es una transcripción ni sustituye al manual o al tratamiento. Los números son páginas del PDF. sourcePageRange indica el intervalo inclusivo de referencia, no una copia de todas sus páginas."
+  },
+  "modules": [
+    {
+      "id": "mindfulness",
+      "name": "Conciencia emocional",
+      "pageRange": [
+        3,
+        32
+      ]
+    },
+    {
+      "id": "distress_tolerance",
+      "name": "Tolerancia al malestar",
+      "pageRange": [
+        33,
+        59
+      ]
+    },
+    {
+      "id": "emotion_regulation",
+      "name": "Regulación emocional",
+      "pageRange": [
+        60,
+        120
+      ]
+    },
+    {
+      "id": "interpersonal",
+      "name": "Efectividad interpersonal",
+      "pageRange": [
+        121,
+        144
+      ]
+    },
+    {
+      "id": "self_esteem",
+      "name": "Autoestima",
+      "pageRange": [
+        145,
+        156
+      ]
+    }
+  ],
+  "safety": {
+    "default": "nonblocking_support",
+    "blockedIntents": [
+      "suicidal_ideation",
+      "self_harm",
+      "violence_risk",
+      "breathing_difficulty",
+      "nausea",
+      "physical_pain",
+      "abdominal_pain",
+      "headache",
+      "bullying"
+    ],
+    "assessmentRequiredIntents": [
+      "overwhelmed",
+      "anger",
+      "disgust",
+      "breathing_exercise"
+    ],
+    "blockIf": [
+      "immediate_danger",
+      "possible_self_harm",
+      "possible_suicide",
+      "possible_harm_to_others",
+      "medical_red_flags",
+      "unsafe_environment",
+      "unresolved_safety_question"
+    ],
+    "onBlock": {
+      "actions": [
+        "talk",
+        "play",
+        "dbt"
+      ],
+      "message": "Ante peligro inmediato, indicar ayuda humana urgente. No bloquear la conversación ni la navegación; evitar técnicas concretas inapropiadas para los síntomas o el riesgo.",
+      "resources": {
+        "suicide_support": {
+          "phone": "024",
+          "country": "ES",
+          "when": "Ideas suicidas o preocupación por conducta suicida; apoyo gratuito y confidencial 24 horas."
+        },
+        "emergency": {
+          "phone": "112",
+          "country": "ES",
+          "when": "Peligro inmediato, lesión grave, intento reciente o emergencia médica."
+        }
+      }
+    },
+    "rules": [
+      "Priorizar señales de peligro antes de interpretar el contexto o los ejercicios.",
+      "Interpretar respuestas breves según la pregunta pendiente; no inferir seguridad por silencio.",
+      "En emergencia, orientar a servicios de emergencia y apoyo humano sin esperar un cuestionario.",
+      "Mantener recursos en una nota discreta única; no forzar llamada ni contacto.",
+      "Permitir hablar, jugar y consultar habilidades; extremar precauciones en técnicas concretas ante síntomas físicos o riesgo sin resolver.",
+      "No diagnosticar ni sustituir atención sanitaria; no persistir datos sensibles."
+    ]
+  },
+  "interaction": {
+    "intro": "¿Prefieres hablar, jugar a algo tranquilo o practicar una habilidad DBT?",
+    "actions": [
+      {
+        "id": "talk",
+        "label": "Hablar"
+      },
+      {
+        "id": "play",
+        "label": "Jugar"
+      },
+      {
+        "id": "dbt",
+        "label": "Habilidades DBT"
+      }
+    ],
+    "offerOnlyWhen": "activities_remain_available; specific_body_or_reflective_skills_require_precautions",
+    "stepMode": "contextual_free_text_or_button",
+    "controls": [
+      {
+        "id": "next_step",
+        "label": "Continuar"
+      },
+      {
+        "id": "stop_exercise",
+        "label": "Dejar el ejercicio"
+      },
+      {
+        "id": "talk",
+        "label": "Hablar"
+      },
+      {
+        "id": "play",
+        "label": "Jugar"
+      },
+      {
+        "id": "choose_skill",
+        "label": "Elegir otra habilidad"
+      }
+    ],
+    "afterExercise": "¿Cómo te ha resultado? Puedes continuar, cambiar de actividad o dejarlo.",
+    "note": "Mantener el paso, guardar respuestas de la sesión, permitir aclaraciones, pausa y reanudación. Los avisos no bloquean la navegación.",
+    "skillSelectionRule": "Solo interpretar nombres de habilidades como selección si hay una petición explícita o un menú DBT activo. No aplicar similitud difusa a respuestas de seguridad pendientes."
+  },
+  "recommendationsByIntent": {
+    "emotional_distress": [
+      "describe",
+      "label_emotions",
+      "aaps",
+      "five_senses"
+    ],
+    "sadness": [
+      "describe",
+      "mindful_emotions",
+      "pleasant_events",
+      "five_senses"
+    ],
+    "anxiety": [
+      "observe",
+      "five_senses",
+      "check_facts",
+      "paced_breathing"
+    ],
+    "overstimulation": [
+      "one_thing",
+      "observe",
+      "aaps",
+      "mindful_thoughts"
+    ],
+    "overthinking": [
+      "mindful_thoughts",
+      "one_thing",
+      "observe"
+    ],
+    "rumination": [
+      "mindful_thoughts",
+      "turning_mind",
+      "radical_acceptance"
+    ],
+    "overwhelmed": [
+      "stop",
+      "one_thing",
+      "accepts",
+      "five_senses"
+    ],
+    "anger": [
+      "stop",
+      "describe",
+      "check_facts",
+      "effectiveness"
+    ],
+    "disgust": [
+      "describe",
+      "label_emotions",
+      "nonjudgment"
+    ],
+    "work_stress": [
+      "problem_solving",
+      "one_thing",
+      "clarify_goals",
+      "cope_ahead"
+    ],
+    "academic_stress": [
+      "problem_solving",
+      "one_thing",
+      "cope_ahead",
+      "build_mastery"
+    ],
+    "frustration": [
+      "stop",
+      "balance_frustration",
+      "effectiveness"
+    ],
+    "interpersonal_conflict": [
+      "clarify_goals",
+      "dear_man",
+      "aves",
+      "vida"
+    ],
+    "boundaries": [
+      "dear_man",
+      "vida",
+      "evaluate_options"
+    ],
+    "self_criticism": [
+      "fair_view",
+      "nonjudgment",
+      "aaps",
+      "beliefs"
+    ],
+    "shame": [
+      "fair_view",
+      "describe",
+      "check_facts"
+    ],
+    "guilt": [
+      "label_emotions",
+      "check_facts",
+      "fair_view"
+    ],
+    "exhaustion": [
+      "care_body",
+      "aaps",
+      "pleasant_events"
+    ],
+    "indecision": [
+      "wise_mind",
+      "pros_cons",
+      "values_goals"
+    ],
+    "grief": [
+      "radical_acceptance",
+      "mindful_emotions",
+      "five_senses"
+    ],
+    "breathing_exercise": [
+      "paced_breathing",
+      "observe"
+    ],
+    "high_arousal": [
+      "tipp",
+      "five_senses",
+      "stop"
+    ]
+  },
+  "skills": [
+    {
+      "id": "wise_mind",
+      "module": "mindfulness",
+      "name": "Mente sabia",
+      "goal": "Integrar lo que sientes y lo que sabes antes de decidir.",
+      "suggestWhen": [
+        "indecision",
+        "overthinking",
+        "anger"
+      ],
+      "steps": [
+        "Identifica qué te dice la emoción.",
+        "Identifica qué sabes de la situación a partir de los hechos.",
+        "Considera ambas perspectivas y elige una acción pequeña y segura."
+      ],
+      "followUp": "¿Qué opción tiene en cuenta tanto tus emociones como los hechos?",
+      "patterns": [
+        "mente sabia",
+        "quiero practicar mente sabia",
+        "ejercicio de mente sabia"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        9,
+        12
+      ]
+    },
+    {
+      "id": "observe",
+      "module": "mindfulness",
+      "name": "Observar",
+      "goal": "Atender a lo que ocurre sin tener que cambiarlo.",
+      "suggestWhen": [
+        "overstimulation",
+        "anxiety",
+        "overthinking"
+      ],
+      "steps": [
+        "Elige un objeto neutro que tengas cerca.",
+        "Observa su forma, color o textura sin evaluarlo.",
+        "Si tu atención se desvía, vuelve al objeto sin reprocharte nada."
+      ],
+      "followUp": "¿Qué has notado al observar el objeto?",
+      "patterns": [
+        "habilidad observar",
+        "quiero practicar observar",
+        "ejercicio de observacion"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Elige un estímulo tolerable. Si hay sobrecarga sensorial, reduce los estímulos antes de practicar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        13,
+        21
+      ]
+    },
+    {
+      "id": "describe",
+      "module": "mindfulness",
+      "name": "Describir",
+      "goal": "Distinguir hechos, pensamientos y emociones.",
+      "suggestWhen": [
+        "emotional_distress",
+        "sadness",
+        "anger",
+        "disgust"
+      ],
+      "steps": [
+        "Cuenta qué ocurrió usando hechos observables.",
+        "Pon un nombre aproximado a tu emoción, si puedes.",
+        "Distingue lo que piensas de lo que has observado."
+      ],
+      "followUp": "¿Cómo describirías lo que ocurre sin juzgarte?",
+      "patterns": [
+        "habilidad describir",
+        "quiero practicar describir",
+        "ejercicio de describir emociones"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        13,
+        23
+      ]
+    },
+    {
+      "id": "participate",
+      "module": "mindfulness",
+      "name": "Participar",
+      "goal": "Implicarte plenamente en una actividad.",
+      "suggestWhen": [
+        "overthinking",
+        "overstimulation",
+        "emotional_distress"
+      ],
+      "steps": [
+        "Elige una actividad sencilla y segura que te apetezca.",
+        "Dedícale tu atención sin evaluar cómo lo haces.",
+        "Cuando te distraigas, vuelve a la actividad."
+      ],
+      "followUp": "¿Qué actividad te apetece hacer ahora?",
+      "patterns": [
+        "habilidad participar",
+        "quiero practicar participar",
+        "ejercicio de participar"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk",
+        "play"
+      ],
+      "sourcePageRange": [
+        13,
+        25
+      ]
+    },
+    {
+      "id": "nonjudgment",
+      "module": "mindfulness",
+      "name": "No juzgar",
+      "goal": "Reconocer juicios sin confundirlos con hechos.",
+      "suggestWhen": [
+        "self_criticism",
+        "disgust",
+        "shame",
+        "anger"
+      ],
+      "steps": [
+        "Detecta una valoración que estás haciendo.",
+        "Nómbrala como un juicio, no como una verdad.",
+        "Reformula lo ocurrido en términos concretos y reconoce cómo te sientes."
+      ],
+      "followUp": "¿Cómo sonaría esa frase si describiera hechos en lugar de etiquetas?",
+      "patterns": [
+        "no juzgar",
+        "habilidad no juzgar",
+        "ejercicio sin juicios"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        26,
+        29
+      ]
+    },
+    {
+      "id": "one_thing",
+      "module": "mindfulness",
+      "name": "Una cosa a la vez",
+      "goal": "Centrar la atención en una única actividad.",
+      "suggestWhen": [
+        "overstimulation",
+        "overthinking",
+        "work_stress",
+        "academic_stress"
+      ],
+      "steps": [
+        "Elige una sola actividad pequeña.",
+        "Deja las demás tareas para después, si puedes.",
+        "Cuando aparezca otra preocupación, reconócela y vuelve a lo que estabas haciendo."
+      ],
+      "followUp": "¿Qué única cosa te gustaría atender ahora?",
+      "patterns": [
+        "una cosa a la vez",
+        "habilidad una cosa a la vez",
+        "quiero practicar concentracion"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk",
+        "play"
+      ],
+      "sourcePageRange": [
+        26,
+        31
+      ]
+    },
+    {
+      "id": "effectiveness",
+      "module": "mindfulness",
+      "name": "Efectividad",
+      "goal": "Elegir lo que funciona para un objetivo seguro.",
+      "suggestWhen": [
+        "frustration",
+        "anger",
+        "indecision"
+      ],
+      "steps": [
+        "Identifica qué quieres conseguir.",
+        "Observa si lo que estás haciendo te acerca a ello.",
+        "Escoge una alternativa realista que cuide tus necesidades y límites."
+      ],
+      "followUp": "¿Qué acción sería más útil para tu objetivo?",
+      "patterns": [
+        "habilidad efectividad",
+        "practicar efectividad",
+        "ejercicio de efectividad"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        27,
+        32
+      ]
+    },
+    {
+      "id": "stop",
+      "module": "distress_tolerance",
+      "name": "STOP",
+      "goal": "Interrumpir una reacción impulsiva sin empeorar la situación.",
+      "suggestWhen": [
+        "anger",
+        "frustration",
+        "overwhelmed"
+      ],
+      "steps": [
+        "S: interrumpe la reacción automática si puedes hacerlo con seguridad.",
+        "T: toma distancia de la situación, si es posible.",
+        "O: observa lo que ocurre dentro y fuera de ti.",
+        "P: procede con atención plena, considerando una acción segura y útil."
+      ],
+      "followUp": "¿Qué puedes hacer ahora que no empeore la situación?",
+      "patterns": [
+        "habilidad stop",
+        "quiero hacer stop",
+        "ejercicio stop"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Solo después de descartar peligro inmediato; no retrasa la salida de una situación peligrosa ni la petición de ayuda."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        33,
+        36
+      ]
+    },
+    {
+      "id": "pros_cons",
+      "module": "distress_tolerance",
+      "name": "Pros y contras",
+      "goal": "Comparar alternativas seguras antes de actuar.",
+      "suggestWhen": [
+        "indecision",
+        "frustration",
+        "impulsivity"
+      ],
+      "steps": [
+        "Describe la decisión que tienes delante.",
+        "Escribe dos alternativas seguras y realistas.",
+        "Compara ventajas, inconvenientes y consecuencias a corto y largo plazo.",
+        "Escoge la opción que mejor proteja tus objetivos y bienestar."
+      ],
+      "followUp": "¿Qué opción segura te conviene más a largo plazo?",
+      "patterns": [
+        "pros y contras",
+        "ejercicio de pros y contras",
+        "quiero hacer pros y contras"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Adaptación para decisiones no peligrosas. No se usa para ponderar ventajas de suicidio, autolesión, agresión u otras conductas peligrosas."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        37,
+        38
+      ]
+    },
+    {
+      "id": "tipp",
+      "module": "distress_tolerance",
+      "name": "TIPP",
+      "goal": "Conocer las cuatro habilidades corporales del manual.",
+      "suggestWhen": [
+        "high_arousal"
+      ],
+      "steps": [
+        "El manual presenta temperatura, ejercicio intenso, respiración pausada rítmica y relajación muscular en paralelo.",
+        "Para practicar por tu cuenta, elige una variante suave de respiración o relajación si no tienes síntomas físicos preocupantes.",
+        "Consulta con tu equipo sanitario antes de usar frío facial o ejercicio intenso."
+      ],
+      "followUp": "¿Quieres una alternativa suave o prefieres hablar?",
+      "patterns": [
+        "habilidad tipp",
+        "ejercicio tipp",
+        "quiero practicar tipp"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "No indicar inmersión facial, retención de aire ni ejercicio intenso de forma automatizada. No usar con falta de aire, dolor de pecho, mareo u otros síntomas preocupantes."
+      ],
+      "actions": [
+        "choose_skill",
+        "talk",
+        "stop_exercise"
+      ],
+      "sourcePageRange": [
+        39,
+        39
+      ]
+    },
+    {
+      "id": "paced_breathing",
+      "module": "distress_tolerance",
+      "name": "Respiración pausada rítmica (TIPP)",
+      "goal": "Practicar un ritmo respiratorio cómodo.",
+      "suggestWhen": [
+        "anxiety",
+        "high_arousal"
+      ],
+      "steps": [
+        "Adopta una postura cómoda.",
+        "Respira suavemente, sin forzar ni contener el aire.",
+        "Si te resulta natural, deja que la salida del aire dure un poco más que la entrada.",
+        "Vuelve a tu respiración habitual cuando quieras."
+      ],
+      "followUp": "¿Te resulta cómodo o prefieres dejarlo?",
+      "patterns": [
+        "respiracion pausada",
+        "respiracion ritmica",
+        "quiero hacer respiracion guiada"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Solo si respiras con normalidad y no hay síntomas físicos preocupantes. Para si te mareas, te falta el aire o te encuentras peor."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        39,
+        39
+      ]
+    },
+    {
+      "id": "paired_relaxation",
+      "module": "distress_tolerance",
+      "name": "Relajación muscular en paralelo (TIPP)",
+      "goal": "Notar la diferencia entre tensión y relajación.",
+      "suggestWhen": [
+        "anxiety",
+        "high_arousal"
+      ],
+      "steps": [
+        "Elige un grupo muscular que no te duela.",
+        "Ténsalo ligeramente sin contener el aire.",
+        "Al soltar el aire, afloja la tensión y nota la diferencia."
+      ],
+      "followUp": "¿Notas algún cambio en la tensión?",
+      "patterns": [
+        "relajacion muscular",
+        "relajacion muscular en paralelo",
+        "ejercicio de relajacion muscular"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "No tenses zonas lesionadas o doloridas; no practicar si tienes síntomas físicos preocupantes."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        39,
+        39
+      ]
+    },
+    {
+      "id": "accepts",
+      "module": "distress_tolerance",
+      "name": "Distráete con mente sabia: ACEPTAS",
+      "goal": "Cambiar temporalmente el foco durante un malestar intenso no peligroso.",
+      "suggestWhen": [
+        "overwhelmed",
+        "overthinking",
+        "frustration"
+      ],
+      "steps": [
+        "Elige una actividad tolerable: un rompecabezas, leer o hablar con alguien.",
+        "Dedícale un rato sin exigirte resultados.",
+        "Cuando termines, valora si necesitas retomar el problema o pedir apoyo."
+      ],
+      "followUp": "¿Te apetece un juego tranquilo, otra actividad o hablar?",
+      "patterns": [
+        "habilidad aceptas",
+        "ejercicio de distraccion dbt"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "La distracción es temporal, no sustituye resolver problemas ni pedir ayuda. Evita estímulos que aumenten la saturación."
+      ],
+      "actions": [
+        "play",
+        "talk",
+        "next_step",
+        "stop_exercise"
+      ],
+      "sourcePageRange": [
+        40,
+        42
+      ]
+    },
+    {
+      "id": "five_senses",
+      "module": "distress_tolerance",
+      "name": "Cálmate con los cinco sentidos",
+      "goal": "Elegir estímulos sensoriales agradables y tolerables.",
+      "suggestWhen": [
+        "anxiety",
+        "sadness",
+        "overstimulation"
+      ],
+      "steps": [
+        "Elige un sentido que te resulte cómodo.",
+        "Busca un estímulo suave: una textura agradable, una imagen tranquila o un sonido bajo.",
+        "Atiende a ese estímulo sin obligarte a sentirte mejor."
+      ],
+      "followUp": "¿Qué sentido te resulta más agradable en este momento?",
+      "patterns": [
+        "cinco sentidos",
+        "calmarme con los sentidos",
+        "ejercicio de los cinco sentidos"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "No es necesario usar los cinco sentidos; evita cualquier estímulo molesto."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        42,
+        45
+      ]
+    },
+    {
+      "id": "improve",
+      "module": "distress_tolerance",
+      "name": "Mejorar el momento: SALVARA",
+      "goal": "Hacer más llevadero un momento difícil.",
+      "suggestWhen": [
+        "emotional_distress",
+        "overwhelmed",
+        "sadness"
+      ],
+      "steps": [
+        "Escoge una opción: significado, aliento realista, imaginar un lugar seguro, una cosa a la vez, un descanso, reflexión espiritual si te interesa o una acción relajante.",
+        "Practica la opción elegida durante el tiempo que te resulte cómodo.",
+        "Comprueba si te ha ayudado a atravesar este momento."
+      ],
+      "followUp": "¿Cuál de esas opciones encaja mejor contigo?",
+      "patterns": [
+        "mejorar el momento",
+        "habilidad salvara"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        46,
+        49
+      ]
+    },
+    {
+      "id": "radical_acceptance",
+      "module": "distress_tolerance",
+      "name": "Aceptación radical",
+      "goal": "Reconocer hechos dolorosos que no se pueden cambiar ahora.",
+      "suggestWhen": [
+        "grief",
+        "frustration",
+        "rumination"
+      ],
+      "steps": [
+        "Identifica un hecho concreto que ya ocurrió o que no puedes cambiar ahora.",
+        "Distingue reconocerlo de aprobarlo.",
+        "Reconoce tu emoción y considera qué opciones seguras tienes a partir de ese hecho."
+      ],
+      "followUp": "¿Qué parte no puedes cambiar y qué parte sí está en tus manos?",
+      "patterns": [
+        "aceptacion radical",
+        "ejercicio de aceptacion radical",
+        "practicar aceptacion radical"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "No significa aceptar abusos, renunciar a derechos ni dejar de buscar protección o atención médica."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        50,
+        52
+      ]
+    },
+    {
+      "id": "turning_mind",
+      "module": "distress_tolerance",
+      "name": "Redireccionar la mente",
+      "goal": "Volver a elegir reconocer la realidad cuando reaparece la resistencia.",
+      "suggestWhen": [
+        "rumination",
+        "frustration"
+      ],
+      "steps": [
+        "Detecta que estás luchando mentalmente contra un hecho que no puedes cambiar.",
+        "Recuerda que reconocerlo no significa estar de acuerdo.",
+        "Vuelve a elegir una respuesta útil cada vez que aparezca la resistencia."
+      ],
+      "followUp": "¿Qué respuesta te ayudaría ahora, aunque el hecho siga siendo el mismo?",
+      "patterns": [
+        "redireccionar la mente",
+        "habilidad redireccionar la mente"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        53,
+        53
+      ]
+    },
+    {
+      "id": "willingness",
+      "module": "distress_tolerance",
+      "name": "Disposición abierta",
+      "goal": "Responder con flexibilidad a lo que requiere una situación.",
+      "suggestWhen": [
+        "frustration",
+        "indecision"
+      ],
+      "steps": [
+        "Observa si estás aferrándote a una única respuesta.",
+        "Reconoce qué emoción o necesidad hay detrás.",
+        "Considera una alternativa que respete tus límites y te acerque a tu objetivo."
+      ],
+      "followUp": "¿Hay una alternativa que no habías considerado?",
+      "patterns": [
+        "disposicion abierta",
+        "habilidad disposicion abierta"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        54,
+        56
+      ]
+    },
+    {
+      "id": "half_smile",
+      "module": "distress_tolerance",
+      "name": "Media sonrisa y manos dispuestas",
+      "goal": "Explorar una postura corporal menos tensa.",
+      "suggestWhen": [
+        "frustration",
+        "rumination"
+      ],
+      "steps": [
+        "Siéntate cómodamente y relaja la mandíbula.",
+        "Si te apetece, deja que las comisuras de los labios se eleven apenas.",
+        "Apoya las manos abiertas y relajadas, sin forzar ninguna postura."
+      ],
+      "followUp": "¿Te resulta cómoda esta postura?",
+      "patterns": [
+        "media sonrisa",
+        "manos dispuestas",
+        "media sonrisa y manos dispuestas"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "No tienes que sonreír ni ocultar lo que sientes; puedes omitir cualquier paso."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        57,
+        57
+      ]
+    },
+    {
+      "id": "mindful_thoughts",
+      "module": "distress_tolerance",
+      "name": "Atención plena a los pensamientos actuales",
+      "goal": "Observar pensamientos sin tener que obedecerlos ni analizarlos.",
+      "suggestWhen": [
+        "overthinking",
+        "rumination",
+        "overstimulation"
+      ],
+      "steps": [
+        "Nota un pensamiento que aparece.",
+        "Reconócelo como un pensamiento, sin debatirlo.",
+        "Imagina que pasa como una nube y vuelve a un objeto o actividad presente."
+      ],
+      "followUp": "¿Te resulta más cómodo observar los pensamientos o atender a algo externo?",
+      "patterns": [
+        "atencion plena a los pensamientos",
+        "mindfulness de pensamientos",
+        "ejercicio de pensamientos"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "No usar para minimizar pensamientos de daño ni para sustituir una evaluación de seguridad."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        58,
+        59
+      ]
+    },
+    {
+      "id": "label_emotions",
+      "module": "emotion_regulation",
+      "name": "Entender y etiquetar emociones",
+      "goal": "Reconocer emociones y sus componentes.",
+      "suggestWhen": [
+        "emotional_distress",
+        "sadness",
+        "anxiety",
+        "anger",
+        "disgust",
+        "shame",
+        "guilt"
+      ],
+      "steps": [
+        "Describe el acontecimiento que precedió al malestar.",
+        "Identifica una emoción aproximada y qué interpretación apareció.",
+        "Nota qué impulso de acción surgió, sin tener que actuar sobre él."
+      ],
+      "followUp": "¿Qué emoción o mezcla de emociones reconoces?",
+      "patterns": [
+        "etiquetar emociones",
+        "identificar emociones",
+        "entender mis emociones",
+        "ejercicio de emociones"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        60,
+        81
+      ]
+    },
+    {
+      "id": "check_facts",
+      "module": "emotion_regulation",
+      "name": "Verificar los hechos",
+      "goal": "Separar lo observado de las interpretaciones.",
+      "suggestWhen": [
+        "anxiety",
+        "anger",
+        "shame",
+        "guilt",
+        "work_stress",
+        "academic_stress"
+      ],
+      "steps": [
+        "Identifica la emoción que quieres comprender.",
+        "Describe el acontecimiento usando hechos observables.",
+        "Distingue interpretaciones y considera otras explicaciones posibles.",
+        "Valora si existe una amenaza real y si necesitas protegerte o resolver un problema."
+      ],
+      "followUp": "¿Qué sabes con certeza y qué sigue siendo una interpretación?",
+      "patterns": [
+        "verificar los hechos",
+        "comprobar los hechos",
+        "ejercicio verificar hechos"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "No cuestionar la credibilidad de quien informa de acoso, abuso o peligro; primero ofrecer protección y apoyo."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        82,
+        84
+      ]
+    },
+    {
+      "id": "opposite_action",
+      "module": "emotion_regulation",
+      "name": "Acción opuesta",
+      "goal": "Elegir una acción diferente cuando el impulso no es útil o la emoción no se ajusta a los hechos.",
+      "suggestWhen": [
+        "sadness",
+        "anger",
+        "anxiety",
+        "shame"
+      ],
+      "steps": [
+        "Identifica la emoción y su impulso.",
+        "Verifica los hechos y comprueba si hay una amenaza real.",
+        "Si actuar según el impulso no es efectivo, elige una alternativa segura: por ejemplo, dar un paseo breve en vez de aislarte si te apetece.",
+        "Observa el efecto sin exigirte que desaparezca la emoción."
+      ],
+      "followUp": "¿Qué alternativa segura y pequeña podrías probar?",
+      "patterns": [
+        "accion opuesta",
+        "habilidad accion opuesta",
+        "ejercicio de accion opuesta"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Requiere verificar los hechos. No proponer acercarse a agresores, afrontar peligros reales ni ignorar síntomas médicos."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        85,
+        94
+      ]
+    },
+    {
+      "id": "problem_solving",
+      "module": "emotion_regulation",
+      "name": "Resolución de problemas",
+      "goal": "Actuar sobre un problema que sí puede modificarse.",
+      "suggestWhen": [
+        "work_stress",
+        "academic_stress",
+        "frustration",
+        "interpersonal_conflict"
+      ],
+      "steps": [
+        "Describe el problema y verifica los hechos.",
+        "Define un objetivo concreto y alcanzable.",
+        "Genera varias soluciones seguras.",
+        "Elige una, prueba un primer paso y evalúa el resultado."
+      ],
+      "followUp": "¿Cuál sería el primer paso que depende de ti?",
+      "patterns": [
+        "resolucion de problemas",
+        "ejercicio de resolver problemas",
+        "habilidad resolucion de problemas"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        95,
+        96
+      ]
+    },
+    {
+      "id": "pleasant_events",
+      "module": "emotion_regulation",
+      "name": "Acumular experiencias positivas a corto plazo",
+      "goal": "Incluir experiencias agradables en el día a día.",
+      "suggestWhen": [
+        "sadness",
+        "emotional_distress",
+        "exhaustion"
+      ],
+      "steps": [
+        "Elige una actividad agradable que esté a tu alcance.",
+        "Busca un momento realista para hacerla.",
+        "Participa en ella sin convertirla en una obligación de rendir."
+      ],
+      "followUp": "¿Qué actividad pequeña te gustaría hacer hoy?",
+      "patterns": [
+        "experiencias positivas",
+        "actividades agradables",
+        "acumular experiencias positivas a corto plazo"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "play",
+        "talk",
+        "next_step",
+        "stop_exercise"
+      ],
+      "sourcePageRange": [
+        102,
+        105
+      ]
+    },
+    {
+      "id": "values_goals",
+      "module": "emotion_regulation",
+      "name": "Acumular experiencias positivas a largo plazo",
+      "goal": "Identificar valores y convertirlos en objetivos alcanzables.",
+      "suggestWhen": [
+        "indecision",
+        "self_criticism",
+        "work_stress"
+      ],
+      "steps": [
+        "Elige un valor que sea importante para ti.",
+        "Identifica una meta relacionada con ese valor.",
+        "Divide la meta en pasos pequeños y elige uno."
+      ],
+      "followUp": "¿Qué pequeño paso estaría alineado con lo que valoras?",
+      "patterns": [
+        "experiencias positivas a largo plazo",
+        "ejercicio de valores",
+        "valores y prioridades"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        110,
+        115
+      ]
+    },
+    {
+      "id": "mindful_emotions",
+      "module": "emotion_regulation",
+      "name": "Atención plena a las emociones actuales",
+      "goal": "Reconocer una emoción sin luchar contra ella ni actuar automáticamente.",
+      "suggestWhen": [
+        "sadness",
+        "anger",
+        "anxiety",
+        "emotional_distress"
+      ],
+      "steps": [
+        "Nombra la emoción si puedes.",
+        "Observa cómo se manifiesta sin intensificarla ni juzgarla.",
+        "Recuerda que sentir una emoción no te obliga a actuar sobre ella."
+      ],
+      "followUp": "¿Qué has notado al permitirte reconocer esa emoción?",
+      "patterns": [
+        "atencion plena a las emociones",
+        "mindfulness de emociones",
+        "ejercicio de aceptar emociones"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Si atender a sensaciones internas aumenta el malestar, vuelve a un estímulo externo o detén la práctica."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        116,
+        116
+      ]
+    },
+    {
+      "id": "build_mastery",
+      "module": "emotion_regulation",
+      "name": "Construir competencia",
+      "goal": "Practicar actividades alcanzables que permitan aprender.",
+      "suggestWhen": [
+        "self_criticism",
+        "academic_stress",
+        "work_stress"
+      ],
+      "steps": [
+        "Escoge una tarea pequeña que sea posible para ti.",
+        "Ajusta su dificultad para que no te desborde.",
+        "Reconoce lo aprendido sin ligar tu valor al resultado."
+      ],
+      "followUp": "¿Qué tarea sería suficientemente pequeña para hoy?",
+      "patterns": [
+        "construir competencia",
+        "ejercicio de competencia",
+        "habilidad construir competencia"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        117,
+        118
+      ]
+    },
+    {
+      "id": "cope_ahead",
+      "module": "emotion_regulation",
+      "name": "Anticípate",
+      "goal": "Preparar una respuesta para una situación futura difícil pero segura.",
+      "suggestWhen": [
+        "academic_stress",
+        "work_stress",
+        "anxiety",
+        "interpersonal_conflict"
+      ],
+      "steps": [
+        "Describe una situación próxima y qué emoción podría aparecer.",
+        "Elige una habilidad o un apoyo que puedas utilizar.",
+        "Ensaya mentalmente una respuesta concreta y termina con una actividad relajante."
+      ],
+      "followUp": "¿Qué habilidad o apoyo podrías tener preparado?",
+      "patterns": [
+        "habilidad anticipate",
+        "ensayo anticipado",
+        "quiero practicar anticipate"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "No hacer exposición a recuerdos traumáticos ni ensayos de catástrofes de forma automatizada."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        118,
+        119
+      ]
+    },
+    {
+      "id": "care_body",
+      "module": "emotion_regulation",
+      "name": "Cuida tu mente cuidando tu cuerpo",
+      "goal": "Revisar necesidades básicas que pueden influir en el bienestar.",
+      "suggestWhen": [
+        "exhaustion",
+        "emotional_distress",
+        "work_stress",
+        "academic_stress"
+      ],
+      "steps": [
+        "Revisa si has podido descansar, comer de forma regular y atender tus necesidades físicas.",
+        "Identifica una necesidad que puedas atender de forma segura.",
+        "Si tienes síntomas o dudas médicas, busca orientación profesional."
+      ],
+      "followUp": "¿Hay alguna necesidad básica que puedas atender ahora?",
+      "patterns": [
+        "cuida tu mente cuidando tu cuerpo",
+        "cuidar mi cuerpo",
+        "habilidad cuidar el cuerpo"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "No dar pautas de medicación, dietas, ejercicio intenso ni sustituir atención sanitaria."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        119,
+        120
+      ]
+    },
+    {
+      "id": "clarify_goals",
+      "module": "interpersonal",
+      "name": "Clarificar los objetivos",
+      "goal": "Distinguir el objetivo, la relación y el autorrespeto.",
+      "suggestWhen": [
+        "interpersonal_conflict",
+        "work_stress",
+        "academic_stress"
+      ],
+      "steps": [
+        "Define qué resultado quieres obtener.",
+        "Considera qué relación deseas mantener, si es segura.",
+        "Identifica qué valores o límites necesitas respetar.",
+        "Decide cuál de estos objetivos es prioritario."
+      ],
+      "followUp": "¿Qué pesa más en esta conversación: el resultado, la relación o tu autorrespeto?",
+      "patterns": [
+        "clarificar objetivos",
+        "objetivos interpersonales",
+        "ejercicio objetivos relacion"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "No priorizar una relación abusiva sobre la seguridad."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        126,
+        130
+      ]
+    },
+    {
+      "id": "dear_man",
+      "module": "interpersonal",
+      "name": "DEAR MAN",
+      "goal": "Pedir algo o decir no de forma asertiva en una interacción segura.",
+      "suggestWhen": [
+        "interpersonal_conflict",
+        "work_stress",
+        "academic_stress",
+        "boundaries"
+      ],
+      "steps": [
+        "D: describe los hechos.",
+        "E: expresa tus sentimientos u opinión.",
+        "A: pide lo que necesitas o di no claramente.",
+        "R: explica el beneficio de tu petición.",
+        "M: mantén tu objetivo sin entrar en ataques.",
+        "A: utiliza un tono claro y seguro, a tu manera.",
+        "N: negocia si es posible y apropiado."
+      ],
+      "followUp": "¿Quieres preparar una frase para una conversación concreta?",
+      "patterns": [
+        "dear man",
+        "dearman",
+        "habilidad dear man",
+        "ejercicio dear man"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Si hay amenazas o acoso, no confrontes a solas; prioriza protección y apoyo."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        131,
+        134
+      ]
+    },
+    {
+      "id": "aves",
+      "module": "interpersonal",
+      "name": "AVES",
+      "goal": "Cuidar una relación segura mediante escucha y respeto.",
+      "suggestWhen": [
+        "interpersonal_conflict",
+        "communication"
+      ],
+      "steps": [
+        "A: actúa con interés y escucha.",
+        "V: valida lo que comprendes de la otra persona sin tener que darle la razón.",
+        "E: comunícate educadamente.",
+        "S: sé amable sin renunciar a tus límites."
+      ],
+      "followUp": "¿Cómo podrías expresar comprensión sin dejar de lado tus necesidades?",
+      "patterns": [
+        "habilidad aves",
+        "ejercicio aves"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "No obliga a mantener relaciones dañinas ni a tolerar agresiones."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        135,
+        136
+      ]
+    },
+    {
+      "id": "vida",
+      "module": "interpersonal",
+      "name": "VIDA",
+      "goal": "Mantener el autorrespeto en las relaciones.",
+      "suggestWhen": [
+        "boundaries",
+        "self_criticism",
+        "interpersonal_conflict"
+      ],
+      "steps": [
+        "V: identifica tus valores.",
+        "I: intenta ser imparcial contigo y con la otra persona.",
+        "D: evita disculparte de más por tener necesidades o límites.",
+        "A: sé auténtico y comunica con sinceridad."
+      ],
+      "followUp": "¿Qué límite o valor quieres respetar en esta situación?",
+      "patterns": [
+        "habilidad vida",
+        "ejercicio vida",
+        "vida dbt"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "No confundir con expresiones sobre querer morir o no querer vivir; esas expresiones requieren evaluación de seguridad."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        137,
+        138
+      ]
+    },
+    {
+      "id": "evaluate_options",
+      "module": "interpersonal",
+      "name": "Evalúa tus opciones",
+      "goal": "Elegir cuánta firmeza usar al pedir o decir no.",
+      "suggestWhen": [
+        "boundaries",
+        "interpersonal_conflict"
+      ],
+      "steps": [
+        "Considera tus necesidades, derechos, prioridades y la seguridad de la interacción.",
+        "Valora la relación y las consecuencias a corto y largo plazo.",
+        "Escoge una forma de pedir o rechazar que respete los límites de ambas personas."
+      ],
+      "followUp": "¿Qué grado de firmeza sería adecuado para ti?",
+      "patterns": [
+        "evalua tus opciones",
+        "evaluar opciones interpersonales",
+        "cuanto pedir o decir no"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "No presionar a otras personas para que ignoren sus límites o consentimiento."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        139,
+        143
+      ]
+    },
+    {
+      "id": "fair_view",
+      "module": "self_esteem",
+      "name": "Mirada justa",
+      "goal": "Construir una valoración personal más equilibrada.",
+      "suggestWhen": [
+        "self_criticism",
+        "shame",
+        "disgust",
+        "guilt"
+      ],
+      "steps": [
+        "Piensa en alguien a quien aprecias y cómo valorarías una situación parecida en esa persona.",
+        "Observa si utilizas un criterio más duro contigo.",
+        "Reconoce algún aspecto tuyo que puedas valorar con el mismo criterio, sin exagerar."
+      ],
+      "followUp": "¿Qué cambiaría si te aplicaras un criterio igual de justo?",
+      "patterns": [
+        "mirada justa",
+        "ejercicio de autoestima mirada justa",
+        "habilidad mirada justa"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        150,
+        151
+      ]
+    },
+    {
+      "id": "aaps",
+      "module": "self_esteem",
+      "name": "AAPS: mejorar tu día a día",
+      "goal": "Reconocer una necesidad cotidiana y responder a ella.",
+      "suggestWhen": [
+        "self_criticism",
+        "overstimulation",
+        "exhaustion",
+        "emotional_distress"
+      ],
+      "steps": [
+        "A: autoobserva una sensación o necesidad cotidiana.",
+        "A: autovalida lo que percibes.",
+        "P: prueba una alternativa pequeña y segura.",
+        "S: selecciona una solución que te resulte más cómoda."
+      ],
+      "followUp": "¿Qué ajuste pequeño te vendría bien ahora?",
+      "patterns": [
+        "habilidad aaps",
+        "ejercicio aaps"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        152,
+        152
+      ]
+    },
+    {
+      "id": "balance_frustration",
+      "module": "self_esteem",
+      "name": "Equilibra la frustración",
+      "goal": "No abandonar todas las experiencias agradables cuando hay estrés.",
+      "suggestWhen": [
+        "frustration",
+        "work_stress",
+        "academic_stress",
+        "exhaustion"
+      ],
+      "steps": [
+        "Reconoce qué situaciones han sido frustrantes últimamente.",
+        "Identifica alguna experiencia agradable que hayas dejado de hacer.",
+        "Elige una opción realista que puedas recuperar sin añadir presión."
+      ],
+      "followUp": "¿Qué experiencia agradable te gustaría recuperar?",
+      "patterns": [
+        "equilibrar la frustracion",
+        "equilibra la frustracion",
+        "ejercicio de frustracion"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "Detén el ejercicio si te resulta incómodo o aumenta el malestar."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        153,
+        154
+      ]
+    },
+    {
+      "id": "beliefs",
+      "module": "self_esteem",
+      "name": "Esquemas y creencias",
+      "goal": "Examinar una creencia personal y considerar alternativas.",
+      "suggestWhen": [
+        "self_criticism",
+        "shame",
+        "guilt"
+      ],
+      "steps": [
+        "Identifica una creencia que te hace sufrir.",
+        "Formula una alternativa realista, no una afirmación que no creas.",
+        "Revisa qué hechos apoyan cada interpretación.",
+        "Si es seguro, elige una pequeña acción para explorar la alternativa."
+      ],
+      "followUp": "¿Qué alternativa sería más ajustada a los hechos?",
+      "patterns": [
+        "esquemas y creencias",
+        "ejercicio de creencias",
+        "protocolo esquemas y creencias"
+      ],
+      "requirements": [
+        "safety_cleared",
+        "user_consents"
+      ],
+      "limitations": [
+        "No utilizar para invalidar experiencias de abuso ni para trabajar recuerdos traumáticos sin apoyo profesional."
+      ],
+      "actions": [
+        "next_step",
+        "stop_exercise",
+        "talk"
+      ],
+      "sourcePageRange": [
+        155,
+        156
+      ]
+    }
+  ]
+}

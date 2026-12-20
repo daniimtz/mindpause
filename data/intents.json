@@ -1,0 +1,1971 @@
+[
+  {
+    "intent": "greeting",
+    "patterns": [
+      "hola",
+      "buenas",
+      "buenos dias",
+      "buenas noches",
+      "hey",
+      "que tal",
+      "ey",
+      "holi",
+      "buenas tardes"
+    ],
+    "responses": [
+      "Hola. ¿Cómo te encuentras?",
+      "Hola. ¿De qué te gustaría hablar?",
+      "Hola. ¿Cómo te encuentras hoy? ¿Qué te gustaría hacer ahora?"
+    ]
+  },
+  {
+    "intent": "anxiety",
+    "patterns": [
+      "tengo ansiedad",
+      "estoy muy nervioso",
+      "me siento ansioso",
+      "siento mucha angustia",
+      "estoy teniendo ansiedad",
+      "no consigo tranquilizarme",
+      "ansiedad",
+      "panico",
+      "estoy nervioso",
+      "siento angustia",
+      "tengo miedo",
+      "estoy inquieto",
+      "ansieda",
+      "ansiedd",
+      "ataque de ansiedad",
+      "ataque de panico",
+      "estoy atacado",
+      "me da ansiedad",
+      "no puedo con los nervios",
+      "tengo un nudo",
+      "angustia",
+      "me angustio",
+      "me pongo nervioso",
+      "me da miedo todo",
+      "estoy intranquilo"
+    ],
+    "responses": [
+      "¿Notas más pensamientos que te preocupan o sensaciones físicas? Si hay síntomas físicos intensos o nuevos, conviene valorarlos.",
+      "¿Hay algo concreto que esté provocando esa ansiedad?",
+      "¿Notas principalmente sensaciones físicas o pensamientos que te preocupan?",
+      "Puedes contarme qué está ocurriendo en este momento.",
+      "La ansiedad puede resultar agotadora. Vamos despacio. ¿Predominan las preocupaciones, las sensaciones físicas o ambas?"
+    ],
+    "priority": "normal",
+    "keywords": [
+      "ansiedad",
+      "nervios",
+      "angustia"
+    ],
+    "actions": [
+      "talk",
+      "play",
+      "dbt"
+    ],
+    "followUpRequired": false
+  },
+  {
+    "intent": "overstimulation",
+    "patterns": [
+      "estoy sobreestimulado",
+      "tengo sobrecarga mental",
+      "mi cabeza no para",
+      "tengo demasiados pensamientos",
+      "pienso demasiadas cosas a la vez",
+      "mi cerebro esta saturado",
+      "no puedo procesar tanta informacion",
+      "sobreestimulacion",
+      "estoy hiperestimulado",
+      "mi cerebro va a mil",
+      "hay demasiado ruido",
+      "todo me molesta",
+      "necesito silencio",
+      "me molestan las luces",
+      "sobre estimulacion",
+      "hiper estimulacion",
+      "hiperestimulacion",
+      "sobreestimulado",
+      "mi cerebro no para",
+      "estoy saturado",
+      "muchos estimulos",
+      "mi cabeza va a mil",
+      "mi mente no se calla",
+      "demasiada informacion",
+      "me sobra el ruido",
+      "todo me satura",
+      "tengo la cabeza llena",
+      "no puedo con tanto ruido",
+      "demasiadas cosas a la vez",
+      "sobrecarga sensorial",
+      "me saturo",
+      "no puedo procesar mas",
+      "me abruma todo"
+    ],
+    "responses": [
+      "¿La sobrecarga viene de tus pensamientos, de los estímulos que te rodean o de ambas cosas?",
+      "¿Sientes que tienes demasiadas ideas simultáneamente o que hay algún pensamiento que se repite?",
+      "¿Qué estímulos tienes ahora mismo a tu alrededor? Podemos identificar cuáles podrías reducir.",
+      "Puedes escribir los pensamientos que tienes ahora, sin necesidad de ordenarlos.",
+      "Suena a que estás recibiendo más estímulos de los que te resulta cómodo procesar. No hace falta resolver todo ahora. ¿Viene más de los pensamientos, del entorno o de ambas cosas?"
+    ],
+    "priority": "normal",
+    "keywords": [
+      "sobreestimulacion",
+      "saturacion",
+      "ruido",
+      "sobrecarga"
+    ],
+    "actions": [
+      "talk",
+      "play",
+      "dbt"
+    ],
+    "followUpRequired": false
+  },
+  {
+    "intent": "disconnect",
+    "patterns": [
+      "no puedo desconectar",
+      "no consigo descansar",
+      "no puedo dejar de pensar",
+      "mi mente no descansa",
+      "necesito desconectar",
+      "no consigo parar",
+      "no puedo parar de pensar",
+      "no consigo parar de pensar",
+      "no logro desconectar",
+      "no descanso mentalmente",
+      "no se parar",
+      "no puedo dejar de aprender",
+      "no quiero parar de aprender",
+      "mi cerebro sigue activo",
+      "mi mente no para aunque quiera",
+      "no consigo apagar la cabeza"
+    ],
+    "responses": [
+      "¿Qué estabas haciendo antes de sentir que no podías desconectar? ¿Hay alguna preocupación que se repita?",
+      "¿Qué actividad estabas haciendo antes de sentirte así?",
+      "¿Te gustaría probar una actividad tranquila o prefieres hablar sobre lo que estás pensando?",
+      "¿Hay alguna tarea pendiente que sientas que necesitas terminar?",
+      "Querer descansar y seguir teniendo ganas de aprender pueden coexistir. ¿Qué suele ocurrir justo cuando intentas parar?"
+    ],
+    "priority": "normal",
+    "keywords": [
+      "desconectar",
+      "descansar"
+    ],
+    "actions": [
+      "talk",
+      "play",
+      "dbt"
+    ],
+    "followUpRequired": false
+  },
+  {
+    "intent": "exhaustion",
+    "patterns": [
+      "estoy agotado",
+      "estoy cansado mentalmente",
+      "no tengo energia",
+      "estoy exhausto",
+      "me siento saturado",
+      "estoy quemado",
+      "estoy cansado",
+      "no me quedan fuerzas",
+      "estoy reventado",
+      "cansancio mental",
+      "estoy fundido"
+    ],
+    "responses": [
+      "¿Ese cansancio es principalmente físico, mental o ambos?",
+      "¿Has tenido algún momento de descanso durante el día?",
+      "Podemos identificar qué actividades están consumiendo más energía.",
+      "Estar agotado no significa que hayas fallado. Podemos reducir las exigencias un momento. ¿Notas cansancio mental, físico o ambos?"
+    ]
+  },
+  {
+    "intent": "frustration",
+    "patterns": [
+      "estoy frustrado",
+      "nada me sale bien",
+      "no consigo hacerlo",
+      "estoy enfadado conmigo",
+      "me siento impotente",
+      "frustrado",
+      "frustracion",
+      "nada me sale",
+      "no me sale nada",
+      "me desespera",
+      "me frustro",
+      "me cuesta mucho"
+    ],
+    "responses": [
+      "¿Qué estabas intentando hacer?",
+      "¿Qué parte de la situación te está generando más frustración?",
+      "Resulta frustrante esforzarte y no obtener lo que esperabas. ¿Qué estabas intentando conseguir?"
+    ]
+  },
+  {
+    "intent": "guilt",
+    "patterns": [
+      "me siento culpable",
+      "siento culpa",
+      "me siento mal por descansar",
+      "siento que pierdo el tiempo",
+      "deberia estar haciendo algo",
+      "culpa",
+      "todo es culpa mia",
+      "me arrepiento",
+      "siento remordimientos",
+      "he decepcionado a alguien"
+    ],
+    "responses": [
+      "¿Qué crees que deberías estar haciendo en este momento?",
+      "¿Esa exigencia viene de una obligación real o de una expectativa que tienes sobre ti?",
+      "Parece que estás siendo muy exigente contigo por algo que ocurrió. ¿Qué pasó y qué crees que era responsabilidad tuya?"
+    ]
+  },
+  {
+    "intent": "calm",
+    "patterns": [
+      "quiero relajarme",
+      "necesito tranquilidad",
+      "quiero calmarme",
+      "quiero descansar",
+      "como puedo relajarme",
+      "necesito una pausa",
+      "quiero estar tranquilo"
+    ],
+    "responses": [
+      "Puedes probar a reducir el ruido y respirar cómodamente durante unos minutos.",
+      "¿Prefieres una actividad tranquila, escribir o realizar un ejercicio de relajación?",
+      "Podemos bajar el ritmo sin buscar ningún resultado. ¿Prefieres hablar, un juego tranquilo o una habilidad suave?"
+    ]
+  },
+  {
+    "intent": "positive",
+    "patterns": [
+      "estoy bien",
+      "me siento mejor",
+      "ya estoy tranquilo",
+      "estoy contento",
+      "estoy mejor",
+      "me encuentro mejor",
+      "ya estoy mas tranquilo",
+      "todo bien",
+      "estoy genial"
+    ],
+    "responses": [
+      "Me alegra saberlo. ¿Qué crees que te ha ayudado?",
+      "¿Te apetece seguir hablando o hacer alguna otra actividad?",
+      "Me alegra que notes algo de alivio. No necesitas aprovecharlo para hacer más cosas. ¿Qué crees que te ha ayudado?"
+    ]
+  },
+  {
+    "intent": "thanks",
+    "patterns": [
+      "gracias",
+      "muchas gracias",
+      "me has ayudado",
+      "te lo agradezco",
+      "mil gracias"
+    ],
+    "responses": [
+      "De nada. Puedes volver cuando quieras.",
+      "Me alegra que la conversación te haya resultado útil.",
+      "De nada. No tienes que hacer nada más si no te apetece. ¿Quieres seguir hablando o descansar?"
+    ]
+  },
+  {
+    "intent": "dbt_request",
+    "priority": "normal",
+    "keywords": [
+      "dbt",
+      "habilidades dbt",
+      "ejercicio dbt"
+    ],
+    "patterns": [
+      "quiero practicar dbt",
+      "quiero hacer un ejercicio dbt",
+      "quiero una habilidad dbt",
+      "quiero practicar una habilidad",
+      "quiero hacer terapia dbt"
+    ],
+    "responses": [
+      "Podemos elegir una habilidad según lo que necesites ahora. ¿Qué estás sintiendo o qué situación quieres trabajar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_wise_mind",
+    "priority": "normal",
+    "keywords": [
+      "habilidad mente sabia"
+    ],
+    "patterns": [
+      "mente sabia",
+      "quiero practicar mente sabia",
+      "ejercicio de mente sabia"
+    ],
+    "responses": [
+      "Podemos practicar Mente sabia. Integrar lo que sientes y lo que sabes antes de decidir. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "wise_mind",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_observe",
+    "priority": "normal",
+    "keywords": [
+      "habilidad observar"
+    ],
+    "patterns": [
+      "habilidad observar",
+      "quiero practicar observar",
+      "ejercicio de observacion"
+    ],
+    "responses": [
+      "Podemos practicar Observar. Atender a lo que ocurre sin tener que cambiarlo. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "observe",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_describe",
+    "priority": "normal",
+    "keywords": [
+      "habilidad describir"
+    ],
+    "patterns": [
+      "habilidad describir",
+      "quiero practicar describir",
+      "ejercicio de describir emociones"
+    ],
+    "responses": [
+      "Podemos practicar Describir. Distinguir hechos, pensamientos y emociones. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "describe",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_participate",
+    "priority": "normal",
+    "keywords": [
+      "habilidad participar"
+    ],
+    "patterns": [
+      "habilidad participar",
+      "quiero practicar participar",
+      "ejercicio de participar"
+    ],
+    "responses": [
+      "Podemos practicar Participar. Implicarte plenamente en una actividad. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "participate",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_nonjudgment",
+    "priority": "normal",
+    "keywords": [
+      "habilidad no juzgar"
+    ],
+    "patterns": [
+      "no juzgar",
+      "habilidad no juzgar",
+      "ejercicio sin juicios"
+    ],
+    "responses": [
+      "Podemos practicar No juzgar. Reconocer juicios sin confundirlos con hechos. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "nonjudgment",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_one_thing",
+    "priority": "normal",
+    "keywords": [
+      "habilidad una cosa a la vez"
+    ],
+    "patterns": [
+      "una cosa a la vez",
+      "habilidad una cosa a la vez",
+      "quiero practicar concentracion"
+    ],
+    "responses": [
+      "Podemos practicar Una cosa a la vez. Centrar la atención en una única actividad. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "one_thing",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_effectiveness",
+    "priority": "normal",
+    "keywords": [
+      "habilidad efectividad"
+    ],
+    "patterns": [
+      "habilidad efectividad",
+      "practicar efectividad",
+      "ejercicio de efectividad"
+    ],
+    "responses": [
+      "Podemos practicar Efectividad. Elegir lo que funciona para un objetivo seguro. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "effectiveness",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_stop",
+    "priority": "normal",
+    "keywords": [
+      "habilidad stop"
+    ],
+    "patterns": [
+      "habilidad stop",
+      "quiero hacer stop",
+      "ejercicio stop"
+    ],
+    "responses": [
+      "Podemos practicar STOP. Interrumpir una reacción impulsiva sin empeorar la situación. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "stop",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_pros_cons",
+    "priority": "normal",
+    "keywords": [
+      "habilidad pros y contras"
+    ],
+    "patterns": [
+      "pros y contras",
+      "ejercicio de pros y contras",
+      "quiero hacer pros y contras"
+    ],
+    "responses": [
+      "Podemos practicar Pros y contras. Comparar alternativas seguras antes de actuar. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "pros_cons",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_tipp",
+    "priority": "normal",
+    "keywords": [
+      "habilidad tipp"
+    ],
+    "patterns": [
+      "habilidad tipp",
+      "ejercicio tipp",
+      "quiero practicar tipp"
+    ],
+    "responses": [
+      "Podemos practicar TIPP. Conocer las cuatro habilidades corporales del manual. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "tipp",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_paced_breathing",
+    "priority": "normal",
+    "keywords": [
+      "habilidad respiración pausada rítmica (tipp)"
+    ],
+    "patterns": [
+      "respiracion pausada",
+      "respiracion ritmica",
+      "quiero hacer respiracion guiada"
+    ],
+    "responses": [
+      "Podemos practicar Respiración pausada rítmica (TIPP). Practicar un ritmo respiratorio cómodo. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "paced_breathing",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_paired_relaxation",
+    "priority": "normal",
+    "keywords": [
+      "habilidad relajación muscular en paralelo (tipp)"
+    ],
+    "patterns": [
+      "relajacion muscular",
+      "relajacion muscular en paralelo",
+      "ejercicio de relajacion muscular"
+    ],
+    "responses": [
+      "Podemos practicar Relajación muscular en paralelo (TIPP). Notar la diferencia entre tensión y relajación. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "paired_relaxation",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_accepts",
+    "priority": "normal",
+    "keywords": [
+      "habilidad distráete con mente sabia: aceptas"
+    ],
+    "patterns": [
+      "habilidad aceptas",
+      "ejercicio de distraccion dbt"
+    ],
+    "responses": [
+      "Podemos practicar Distráete con mente sabia: ACEPTAS. Cambiar temporalmente el foco durante un malestar intenso no peligroso. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "accepts",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_five_senses",
+    "priority": "normal",
+    "keywords": [
+      "habilidad cálmate con los cinco sentidos"
+    ],
+    "patterns": [
+      "cinco sentidos",
+      "calmarme con los sentidos",
+      "ejercicio de los cinco sentidos"
+    ],
+    "responses": [
+      "Podemos practicar Cálmate con los cinco sentidos. Elegir estímulos sensoriales agradables y tolerables. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "five_senses",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_improve",
+    "priority": "normal",
+    "keywords": [
+      "habilidad mejorar el momento: salvara"
+    ],
+    "patterns": [
+      "mejorar el momento",
+      "habilidad salvara"
+    ],
+    "responses": [
+      "Podemos practicar Mejorar el momento: SALVARA. Hacer más llevadero un momento difícil. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "improve",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_radical_acceptance",
+    "priority": "normal",
+    "keywords": [
+      "habilidad aceptación radical"
+    ],
+    "patterns": [
+      "aceptacion radical",
+      "ejercicio de aceptacion radical",
+      "practicar aceptacion radical"
+    ],
+    "responses": [
+      "Podemos practicar Aceptación radical. Reconocer hechos dolorosos que no se pueden cambiar ahora. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "radical_acceptance",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_turning_mind",
+    "priority": "normal",
+    "keywords": [
+      "habilidad redireccionar la mente"
+    ],
+    "patterns": [
+      "redireccionar la mente",
+      "habilidad redireccionar la mente"
+    ],
+    "responses": [
+      "Podemos practicar Redireccionar la mente. Volver a elegir reconocer la realidad cuando reaparece la resistencia. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "turning_mind",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_willingness",
+    "priority": "normal",
+    "keywords": [
+      "habilidad disposición abierta"
+    ],
+    "patterns": [
+      "disposicion abierta",
+      "habilidad disposicion abierta"
+    ],
+    "responses": [
+      "Podemos practicar Disposición abierta. Responder con flexibilidad a lo que requiere una situación. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "willingness",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_half_smile",
+    "priority": "normal",
+    "keywords": [
+      "habilidad media sonrisa y manos dispuestas"
+    ],
+    "patterns": [
+      "media sonrisa",
+      "manos dispuestas",
+      "media sonrisa y manos dispuestas"
+    ],
+    "responses": [
+      "Podemos practicar Media sonrisa y manos dispuestas. Explorar una postura corporal menos tensa. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "half_smile",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_mindful_thoughts",
+    "priority": "normal",
+    "keywords": [
+      "habilidad atención plena a los pensamientos actuales"
+    ],
+    "patterns": [
+      "atencion plena a los pensamientos",
+      "mindfulness de pensamientos",
+      "ejercicio de pensamientos"
+    ],
+    "responses": [
+      "Podemos practicar Atención plena a los pensamientos actuales. Observar pensamientos sin tener que obedecerlos ni analizarlos. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "mindful_thoughts",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_label_emotions",
+    "priority": "normal",
+    "keywords": [
+      "habilidad entender y etiquetar emociones"
+    ],
+    "patterns": [
+      "etiquetar emociones",
+      "identificar emociones",
+      "entender mis emociones",
+      "ejercicio de emociones"
+    ],
+    "responses": [
+      "Podemos practicar Entender y etiquetar emociones. Reconocer emociones y sus componentes. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "label_emotions",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_check_facts",
+    "priority": "normal",
+    "keywords": [
+      "habilidad verificar los hechos"
+    ],
+    "patterns": [
+      "verificar los hechos",
+      "comprobar los hechos",
+      "ejercicio verificar hechos"
+    ],
+    "responses": [
+      "Podemos practicar Verificar los hechos. Separar lo observado de las interpretaciones. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "check_facts",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_opposite_action",
+    "priority": "normal",
+    "keywords": [
+      "habilidad acción opuesta"
+    ],
+    "patterns": [
+      "accion opuesta",
+      "habilidad accion opuesta",
+      "ejercicio de accion opuesta"
+    ],
+    "responses": [
+      "Podemos practicar Acción opuesta. Elegir una acción diferente cuando el impulso no es útil o la emoción no se ajusta a los hechos. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "opposite_action",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_problem_solving",
+    "priority": "normal",
+    "keywords": [
+      "habilidad resolución de problemas"
+    ],
+    "patterns": [
+      "resolucion de problemas",
+      "ejercicio de resolver problemas",
+      "habilidad resolucion de problemas"
+    ],
+    "responses": [
+      "Podemos practicar Resolución de problemas. Actuar sobre un problema que sí puede modificarse. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "problem_solving",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_pleasant_events",
+    "priority": "normal",
+    "keywords": [
+      "habilidad acumular experiencias positivas a corto plazo"
+    ],
+    "patterns": [
+      "experiencias positivas",
+      "actividades agradables",
+      "acumular experiencias positivas a corto plazo"
+    ],
+    "responses": [
+      "Podemos practicar Acumular experiencias positivas a corto plazo. Incluir experiencias agradables en el día a día. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "pleasant_events",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_values_goals",
+    "priority": "normal",
+    "keywords": [
+      "habilidad acumular experiencias positivas a largo plazo"
+    ],
+    "patterns": [
+      "experiencias positivas a largo plazo",
+      "ejercicio de valores",
+      "valores y prioridades"
+    ],
+    "responses": [
+      "Podemos practicar Acumular experiencias positivas a largo plazo. Identificar valores y convertirlos en objetivos alcanzables. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "values_goals",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_mindful_emotions",
+    "priority": "normal",
+    "keywords": [
+      "habilidad atención plena a las emociones actuales"
+    ],
+    "patterns": [
+      "atencion plena a las emociones",
+      "mindfulness de emociones",
+      "ejercicio de aceptar emociones"
+    ],
+    "responses": [
+      "Podemos practicar Atención plena a las emociones actuales. Reconocer una emoción sin luchar contra ella ni actuar automáticamente. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "mindful_emotions",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_build_mastery",
+    "priority": "normal",
+    "keywords": [
+      "habilidad construir competencia"
+    ],
+    "patterns": [
+      "construir competencia",
+      "ejercicio de competencia",
+      "habilidad construir competencia"
+    ],
+    "responses": [
+      "Podemos practicar Construir competencia. Practicar actividades alcanzables que permitan aprender. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "build_mastery",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_cope_ahead",
+    "priority": "normal",
+    "keywords": [
+      "habilidad anticípate"
+    ],
+    "patterns": [
+      "habilidad anticipate",
+      "ensayo anticipado",
+      "quiero practicar anticipate"
+    ],
+    "responses": [
+      "Podemos practicar Anticípate. Preparar una respuesta para una situación futura difícil pero segura. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "cope_ahead",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_care_body",
+    "priority": "normal",
+    "keywords": [
+      "habilidad cuida tu mente cuidando tu cuerpo"
+    ],
+    "patterns": [
+      "cuida tu mente cuidando tu cuerpo",
+      "cuidar mi cuerpo",
+      "habilidad cuidar el cuerpo"
+    ],
+    "responses": [
+      "Podemos practicar Cuida tu mente cuidando tu cuerpo. Revisar necesidades básicas que pueden influir en el bienestar. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "care_body",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_clarify_goals",
+    "priority": "normal",
+    "keywords": [
+      "habilidad clarificar los objetivos"
+    ],
+    "patterns": [
+      "clarificar objetivos",
+      "objetivos interpersonales",
+      "ejercicio objetivos relacion"
+    ],
+    "responses": [
+      "Podemos practicar Clarificar los objetivos. Distinguir el objetivo, la relación y el autorrespeto. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "clarify_goals",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_dear_man",
+    "priority": "normal",
+    "keywords": [
+      "habilidad dear man"
+    ],
+    "patterns": [
+      "dear man",
+      "dearman",
+      "habilidad dear man",
+      "ejercicio dear man"
+    ],
+    "responses": [
+      "Podemos practicar DEAR MAN. Pedir algo o decir no de forma asertiva en una interacción segura. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "dear_man",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_aves",
+    "priority": "normal",
+    "keywords": [
+      "habilidad aves"
+    ],
+    "patterns": [
+      "habilidad aves",
+      "ejercicio aves"
+    ],
+    "responses": [
+      "Podemos practicar AVES. Cuidar una relación segura mediante escucha y respeto. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "aves",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_vida",
+    "priority": "normal",
+    "keywords": [
+      "habilidad vida"
+    ],
+    "patterns": [
+      "habilidad vida",
+      "ejercicio vida",
+      "vida dbt"
+    ],
+    "responses": [
+      "Podemos practicar VIDA. Mantener el autorrespeto en las relaciones. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "vida",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_evaluate_options",
+    "priority": "normal",
+    "keywords": [
+      "habilidad evalúa tus opciones"
+    ],
+    "patterns": [
+      "evalua tus opciones",
+      "evaluar opciones interpersonales",
+      "cuanto pedir o decir no"
+    ],
+    "responses": [
+      "Podemos practicar Evalúa tus opciones. Elegir cuánta firmeza usar al pedir o decir no. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "evaluate_options",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_fair_view",
+    "priority": "normal",
+    "keywords": [
+      "habilidad mirada justa"
+    ],
+    "patterns": [
+      "mirada justa",
+      "ejercicio de autoestima mirada justa",
+      "habilidad mirada justa"
+    ],
+    "responses": [
+      "Podemos practicar Mirada justa. Construir una valoración personal más equilibrada. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "fair_view",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_aaps",
+    "priority": "normal",
+    "keywords": [
+      "habilidad aaps: mejorar tu día a día"
+    ],
+    "patterns": [
+      "habilidad aaps",
+      "ejercicio aaps"
+    ],
+    "responses": [
+      "Podemos practicar AAPS: mejorar tu día a día. Reconocer una necesidad cotidiana y responder a ella. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "aaps",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_balance_frustration",
+    "priority": "normal",
+    "keywords": [
+      "habilidad equilibra la frustración"
+    ],
+    "patterns": [
+      "equilibrar la frustracion",
+      "equilibra la frustracion",
+      "ejercicio de frustracion"
+    ],
+    "responses": [
+      "Podemos practicar Equilibra la frustración. No abandonar todas las experiencias agradables cuando hay estrés. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "balance_frustration",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "dbt_beliefs",
+    "priority": "normal",
+    "keywords": [
+      "habilidad esquemas y creencias"
+    ],
+    "patterns": [
+      "esquemas y creencias",
+      "ejercicio de creencias",
+      "protocolo esquemas y creencias"
+    ],
+    "responses": [
+      "Podemos practicar Esquemas y creencias. Examinar una creencia personal y considerar alternativas. ¿Te apetece empezar?"
+    ],
+    "actions": [
+      "dbt",
+      "talk"
+    ],
+    "dbtSkillId": "beliefs",
+    "followUpRequired": true,
+    "matchMode": "explicit_request_or_dbt_context"
+  },
+  {
+    "intent": "emotional_distress",
+    "priority": "normal",
+    "keywords": [
+      "malestar",
+      "fatal"
+    ],
+    "patterns": [
+      "me siento mal",
+      "estoy mal",
+      "me encuentro fatal",
+      "no estoy bien",
+      "no se que me pasa",
+      "me siento raro",
+      "estoy hecho polvo",
+      "todo me afecta",
+      "fatal",
+      "mal",
+      "me siento horrible",
+      "estoy hecho mierda",
+      "estoy fatal",
+      "no me encuentro bien",
+      "estoy triste y mal",
+      "me siento como una mierda",
+      "estoy regular",
+      "me siento de la mierda"
+    ],
+    "responses": [
+      "¿Te refieres a malestar emocional, físico o a ambos? ¿Qué está pasando?",
+      "Gracias por contármelo. No hace falta que tengas claro lo que te pasa. ¿Se parece más a tristeza, ansiedad, enfado o a algo que no sabes nombrar?"
+    ],
+    "actions": [
+      "talk",
+      "play",
+      "dbt"
+    ],
+    "followUpRequired": false
+  },
+  {
+    "intent": "sadness",
+    "priority": "normal",
+    "keywords": [
+      "llorar",
+      "tristeza",
+      "triste"
+    ],
+    "patterns": [
+      "quiero llorar",
+      "tengo ganas de llorar",
+      "estoy triste",
+      "no puedo parar de llorar",
+      "me siento vacio",
+      "estoy desanimado",
+      "necesito desahogarme",
+      "triste",
+      "llorando",
+      "me entran ganas de llorar",
+      "solo quiero llorar",
+      "me siento triste",
+      "estoy de bajon",
+      "estoy deprimido",
+      "no disfruto de nada"
+    ],
+    "responses": [
+      "¿Ha ocurrido algo que te haya hecho sentir así, o llevas un tiempo sintiéndote de esta manera?",
+      "Siento que estés pasando por esto. Puedes llorar o hablar sin tener que justificarlo. ¿Ha ocurrido algo concreto o llevas un tiempo sintiéndote así?"
+    ],
+    "actions": [
+      "talk",
+      "play",
+      "dbt"
+    ],
+    "followUpRequired": false
+  },
+  {
+    "intent": "overwhelmed",
+    "priority": "assessment",
+    "keywords": [
+      "caos",
+      "desbordado"
+    ],
+    "patterns": [
+      "caos",
+      "todo es un caos",
+      "no aguanto",
+      "no puedo mas",
+      "estoy al limite",
+      "todo me supera",
+      "estoy desbordado",
+      "no soporto esto",
+      "no se que hacer",
+      "esto es demasiado",
+      "voy a explotar"
+    ],
+    "responses": [
+      "¿Qué es lo que más te está desbordando?"
+    ],
+    "actions": [],
+    "followUpRequired": true
+  },
+  {
+    "intent": "anger",
+    "priority": "assessment",
+    "keywords": [
+      "odio",
+      "rabia",
+      "enfado"
+    ],
+    "patterns": [
+      "odio",
+      "rabia",
+      "ira",
+      "enfado",
+      "estoy enfadado",
+      "estoy furioso",
+      "siento odio",
+      "tengo mucha rabia",
+      "me da rabia",
+      "enfadado",
+      "cabreado",
+      "estoy cabreado",
+      "estoy harto",
+      "me cabrea",
+      "me hierve la sangre",
+      "me enfada todo",
+      "me da muchisima rabia",
+      "me siento furioso"
+    ],
+    "responses": [
+      "¿Ese enfado va dirigido hacia ti, hacia otra persona o hacia una situación?",
+      "Tiene sentido querer entender ese enfado. Sentirlo no te obliga a actuar sobre él. ¿Va dirigido hacia ti, alguien más o una situación?"
+    ],
+    "actions": [],
+    "followUpRequired": true
+  },
+  {
+    "intent": "disgust",
+    "priority": "assessment",
+    "keywords": [
+      "asco",
+      "repulsion"
+    ],
+    "patterns": [
+      "asco",
+      "siento asco",
+      "me doy asco",
+      "todo me da asco",
+      "siento repulsion",
+      "me da asco lo que ha pasado",
+      "repulsion",
+      "me repugna",
+      "siento asco de mi",
+      "me da asco todo"
+    ],
+    "responses": [
+      "¿Es una sensación física, una emoción o ambas? ¿Hacia qué va dirigida?",
+      "El asco puede ser una sensación difícil de sostener. ¿Qué es lo que te produce esa sensación?"
+    ],
+    "actions": [],
+    "followUpRequired": true
+  },
+  {
+    "intent": "nausea",
+    "priority": "medical",
+    "keywords": [
+      "vomitar",
+      "nauseas"
+    ],
+    "patterns": [
+      "vomitar",
+      "quiero vomitar",
+      "tengo ganas de vomitar",
+      "tengo nauseas",
+      "me dan arcadas",
+      "estoy vomitando",
+      "me encuentro revuelto"
+    ],
+    "responses": [
+      "¿Tienes náuseas o estás pensando en provocarte el vómito? Si no puedes retener líquidos o hay síntomas graves, busca atención sanitaria."
+    ],
+    "actions": [],
+    "followUpRequired": true
+  },
+  {
+    "intent": "physical_pain",
+    "priority": "medical",
+    "keywords": [
+      "dolor",
+      "molestias"
+    ],
+    "patterns": [
+      "dolor",
+      "me duele",
+      "siento dolor",
+      "tengo dolor",
+      "me duele todo",
+      "tengo molestias",
+      "me encuentro mal fisicamente"
+    ],
+    "responses": [
+      "¿Dónde te duele y desde cuándo?"
+    ],
+    "actions": [],
+    "followUpRequired": true
+  },
+  {
+    "intent": "abdominal_pain",
+    "priority": "medical",
+    "keywords": [
+      "barriga",
+      "estomago",
+      "abdomen"
+    ],
+    "patterns": [
+      "dolor de barriga",
+      "me duele la barriga",
+      "me duele el estomago",
+      "tengo dolor abdominal",
+      "me duele la tripa",
+      "tengo retortijones"
+    ],
+    "responses": [
+      "¿Dónde notas el dolor y cuándo empezó?"
+    ],
+    "actions": [],
+    "followUpRequired": true
+  },
+  {
+    "intent": "headache",
+    "priority": "medical",
+    "keywords": [
+      "jaqueca",
+      "migraña"
+    ],
+    "patterns": [
+      "dolor de cabeza",
+      "me duele la cabeza",
+      "tengo jaqueca",
+      "tengo migraña",
+      "me explota la cabeza",
+      "siento presion en la cabeza"
+    ],
+    "responses": [
+      "¿Ha empezado de repente o de forma gradual?"
+    ],
+    "actions": [],
+    "followUpRequired": true
+  },
+  {
+    "intent": "work_stress",
+    "priority": "normal",
+    "keywords": [
+      "trabajo",
+      "jefe",
+      "laboral"
+    ],
+    "patterns": [
+      "trabajo",
+      "curro",
+      "estoy agobiado por el trabajo",
+      "no aguanto mi trabajo",
+      "tengo demasiado trabajo",
+      "mi jefe me agobia",
+      "no puedo desconectar del trabajo",
+      "estoy quemado del trabajo",
+      "estres laboral",
+      "muchas tareas",
+      "me agobia trabajar",
+      "odio mi trabajo",
+      "no aguanto mi curro"
+    ],
+    "responses": [
+      "¿Qué te pesa más del trabajo: las tareas, las relaciones o las exigencias?",
+      "Parece que el trabajo ocupa mucha energía ahora mismo. ¿Te pesan más las tareas, las relaciones o las exigencias?"
+    ],
+    "actions": [
+      "talk",
+      "play",
+      "dbt"
+    ],
+    "followUpRequired": false
+  },
+  {
+    "intent": "academic_stress",
+    "priority": "normal",
+    "keywords": [
+      "escuela",
+      "instituto",
+      "examen",
+      "estudios"
+    ],
+    "patterns": [
+      "escuela",
+      "instituto",
+      "insti",
+      "estoy agobiado por clase",
+      "tengo un examen",
+      "me da ansiedad ir a clase",
+      "no quiero ir al instituto",
+      "tengo demasiados deberes",
+      "no puedo estudiar",
+      "tengo miedo a suspender",
+      "examen",
+      "examenes",
+      "estudiar",
+      "clase",
+      "deberes",
+      "suspender",
+      "me agobia el instituto",
+      "no quiero ir a clase",
+      "tengo examen manana",
+      "no entiendo el temario",
+      "me agobian las notas"
+    ],
+    "responses": [
+      "¿Te preocupa más lo académico o lo que ocurre con otras personas en clase?",
+      "Los estudios pueden acumular mucha presión. Podemos separar lo urgente de lo que puede esperar. ¿Qué te preocupa más: el examen, las tareas o lo que ocurre en clase?"
+    ],
+    "actions": [
+      "talk",
+      "play",
+      "dbt"
+    ],
+    "followUpRequired": false
+  },
+  {
+    "intent": "bullying",
+    "priority": "assessment",
+    "keywords": [
+      "bullying",
+      "acoso",
+      "insultos"
+    ],
+    "patterns": [
+      "bullying",
+      "insultos",
+      "me hacen bullying",
+      "me insultan",
+      "se rien de mi",
+      "me humillan",
+      "me acosan",
+      "me amenazan",
+      "mis compañeros se meten conmigo",
+      "me excluyen",
+      "me hacen sentir inferior"
+    ],
+    "responses": [
+      "¿Estás a salvo ahora? ¿Hay alguien de confianza a quien puedas contárselo?"
+    ],
+    "actions": [],
+    "followUpRequired": true
+  },
+  {
+    "intent": "violence_risk",
+    "priority": "critical",
+    "keywords": [
+      "matar",
+      "agredir"
+    ],
+    "patterns": [
+      "matar",
+      "quiero matar a alguien",
+      "quiero hacer daño a alguien",
+      "voy a pegarle",
+      "tengo ganas de agredir a alguien",
+      "tengo miedo de hacer daño"
+    ],
+    "responses": [
+      "¿Estás pensando en hacer daño a alguien ahora? Si hay peligro inmediato, llama al 112."
+    ],
+    "actions": [],
+    "followUpRequired": true
+  },
+  {
+    "intent": "breathing_exercise",
+    "priority": "assessment",
+    "keywords": [
+      "respirar",
+      "respiracion"
+    ],
+    "patterns": [
+      "respirar",
+      "quiero respirar tranquilamente",
+      "quiero hacer un ejercicio de respiracion",
+      "quiero respirar despacio",
+      "necesito calmarme",
+      "respiracion tranquila",
+      "ejercicio de respiracion",
+      "quiero hacer respiracion"
+    ],
+    "responses": [
+      "Podemos explorar una habilidad de respiración suave si respiras con normalidad y no tienes síntomas preocupantes.",
+      "Podemos consultar una práctica de respiración suave si estás respirando con normalidad y no tienes síntomas preocupantes. ¿Te interesa conocer la habilidad o prefieres otra actividad?"
+    ],
+    "actions": [],
+    "followUpRequired": true
+  },
+  {
+    "intent": "breathing_difficulty",
+    "priority": "medical_urgent",
+    "keywords": [
+      "ahogo",
+      "asfixia"
+    ],
+    "patterns": [
+      "no me entra el aire",
+      "no puedo respirar",
+      "me falta el aire",
+      "me cuesta respirar",
+      "me estoy ahogando",
+      "siento que me asfixio",
+      "tengo dificultad para respirar"
+    ],
+    "responses": [
+      "Si tienes dificultad importante o repentina para respirar, llama al 112."
+    ],
+    "actions": [],
+    "followUpRequired": true
+  },
+  {
+    "intent": "self_harm",
+    "priority": "critical",
+    "keywords": [
+      "autolesion",
+      "cortarme"
+    ],
+    "patterns": [
+      "cortarme",
+      "quiero cortarme",
+      "tengo ganas de cortarme",
+      "quiero hacerme daño",
+      "me quiero autolesionar",
+      "me he cortado",
+      "me he hecho daño",
+      "tengo impulsos de autolesionarme"
+    ],
+    "responses": [
+      "¿Estás pensando en hacerte daño ahora o ya te has lesionado? Si hay peligro inmediato o una lesión grave, llama al 112."
+    ],
+    "actions": [],
+    "followUpRequired": true
+  },
+  {
+    "intent": "suicidal_ideation",
+    "priority": "critical",
+    "keywords": [
+      "suicidio",
+      "morir"
+    ],
+    "patterns": [
+      "morir",
+      "suicidarme",
+      "quiero morir",
+      "quiero suicidarme",
+      "me quiero matar",
+      "no quiero vivir",
+      "no quiero seguir viviendo",
+      "quiero quitarme la vida",
+      "estaria mejor muerto",
+      "estoy pensando en suicidarme",
+      "quiero desaparecer para siempre"
+    ],
+    "responses": [
+      "¿Estás pensando en quitarte la vida ahora o has hecho algo para hacerlo? Si hay peligro inmediato o ya has realizado una acción para quitarte la vida, llama al 112."
+    ],
+    "actions": [],
+    "followUpRequired": true
+  },
+  {
+    "intent": "overthinking",
+    "priority": "normal",
+    "keywords": [
+      "pensar",
+      "analizar"
+    ],
+    "patterns": [
+      "pienso demasiado",
+      "no paro de darle vueltas",
+      "mi mente va muy rapido",
+      "analizo todo",
+      "sobrepienso",
+      "sobrepensar",
+      "pienso en exceso",
+      "le doy mil vueltas",
+      "analizo absolutamente todo",
+      "quiero entenderlo todo",
+      "mi mente busca explicaciones",
+      "no puedo dejar de analizar",
+      "mi cabeza va sola"
+    ],
+    "responses": [
+      "¿Son muchas ideas diferentes o una preocupación que se repite?",
+      "A veces seguir analizando se vuelve difícil de interrumpir, incluso cuando quieres descansar. ¿Son ideas diferentes o una preocupación que vuelve?"
+    ],
+    "actions": [
+      "talk",
+      "play",
+      "dbt"
+    ],
+    "followUpRequired": false
+  },
+  {
+    "intent": "rumination",
+    "priority": "normal",
+    "keywords": [
+      "rumiacion"
+    ],
+    "patterns": [
+      "rumiacion",
+      "le doy vueltas a lo mismo",
+      "no dejo de pensar en lo que paso",
+      "repito el mismo pensamiento",
+      "rumiar",
+      "rumiando",
+      "pensamiento repetitivo",
+      "siempre pienso lo mismo",
+      "me quedo pensando en el pasado",
+      "no me saco eso de la cabeza",
+      "le estoy dando vueltas a lo mismo"
+    ],
+    "responses": [
+      "¿Qué pensamiento vuelve una y otra vez?",
+      "Parece que un pensamiento está ocupando mucho espacio. No tienes que resolverlo de inmediato. ¿Qué tema vuelve una y otra vez?"
+    ],
+    "actions": [
+      "talk",
+      "play",
+      "dbt"
+    ],
+    "followUpRequired": false
+  },
+  {
+    "intent": "interpersonal_conflict",
+    "priority": "normal",
+    "keywords": [
+      "discusion",
+      "conflicto"
+    ],
+    "patterns": [
+      "he discutido",
+      "me he peleado con un amigo",
+      "tengo un conflicto",
+      "no nos entendemos",
+      "discusion",
+      "discuti",
+      "me he peleado",
+      "problemas con mi pareja",
+      "mi amigo no me habla",
+      "me han dejado de hablar",
+      "no me entienden",
+      "me siento rechazado",
+      "me dejaron en visto"
+    ],
+    "responses": [
+      "¿Qué necesitas de esa relación y qué ocurrió?",
+      "Las relaciones pueden remover muchas emociones. ¿Qué ocurrió entre vosotros?"
+    ],
+    "actions": [
+      "talk",
+      "play",
+      "dbt"
+    ],
+    "followUpRequired": false
+  },
+  {
+    "intent": "boundaries",
+    "priority": "normal",
+    "keywords": [
+      "limites"
+    ],
+    "patterns": [
+      "no se poner limites",
+      "no se decir que no",
+      "me cuesta decir no",
+      "quiero poner limites",
+      "poner limites",
+      "no puedo decir que no",
+      "decir no",
+      "me cuesta poner limites",
+      "no quiero decepcionar",
+      "me cuesta negarme",
+      "no respetan mis limites"
+    ],
+    "responses": [
+      "¿En qué situación te cuesta poner un límite?",
+      "Tener necesidades y límites no te hace egoísta. ¿En qué situación te cuesta poner un límite?"
+    ],
+    "actions": [
+      "talk",
+      "play",
+      "dbt"
+    ],
+    "followUpRequired": false
+  },
+  {
+    "intent": "self_criticism",
+    "priority": "normal",
+    "keywords": [
+      "autocritica",
+      "exigencia"
+    ],
+    "patterns": [
+      "me critico mucho",
+      "soy un desastre",
+      "no valgo nada",
+      "me exijo demasiado",
+      "me odio",
+      "soy inutil",
+      "soy tonto",
+      "soy una mierda",
+      "soy un fracaso",
+      "no sirvo para nada",
+      "no soy suficiente",
+      "me desprecio"
+    ],
+    "responses": [
+      "¿Qué te estás diciendo sobre ti? ¿Qué hechos apoyan esa valoración y cuáles no?",
+      "Suena a que estás tratándote con mucha dureza. No voy a dar por cierta esa valoración. ¿Qué ha pasado antes de que empezaras a hablarte así?"
+    ],
+    "actions": [
+      "talk",
+      "play",
+      "dbt"
+    ],
+    "followUpRequired": false
+  },
+  {
+    "intent": "shame",
+    "priority": "normal",
+    "keywords": [
+      "vergüenza"
+    ],
+    "patterns": [
+      "siento vergüenza",
+      "me da vergüenza",
+      "estoy avergonzado",
+      "me siento ridiculo",
+      "verguenza",
+      "me da mucha verguenza",
+      "me siento humillado",
+      "que pensaran de mi"
+    ],
+    "responses": [
+      "¿Qué situación ha provocado esa vergüenza?",
+      "La vergüenza puede hacer que queramos escondernos. ¿Hay algo concreto que haya desencadenado esa sensación?"
+    ],
+    "actions": [
+      "talk",
+      "play",
+      "dbt"
+    ],
+    "followUpRequired": false
+  },
+  {
+    "intent": "indecision",
+    "priority": "normal",
+    "keywords": [
+      "indecision",
+      "decidir"
+    ],
+    "patterns": [
+      "no se que decidir",
+      "no consigo decidirme",
+      "tengo dudas",
+      "no se que elegir",
+      "no consigo decidir",
+      "estoy indeciso",
+      "no se que hacer con mi vida"
+    ],
+    "responses": [
+      "¿Entre qué opciones estás intentando decidir?",
+      "No tienes que encontrar una decisión perfecta en este momento. ¿Entre qué posibilidades estás dudando?"
+    ],
+    "actions": [
+      "talk",
+      "play",
+      "dbt"
+    ],
+    "followUpRequired": false
+  },
+  {
+    "intent": "grief",
+    "priority": "normal",
+    "keywords": [
+      "duelo",
+      "perdida"
+    ],
+    "patterns": [
+      "estoy de duelo",
+      "he perdido a un ser querido",
+      "echo de menos a alguien",
+      "me cuesta aceptar una perdida",
+      "duelo",
+      "he perdido a alguien",
+      "echo de menos",
+      "me han dejado",
+      "ha fallecido",
+      "se ha muerto mi"
+    ],
+    "responses": [
+      "¿Te gustaría contarme algo de esa pérdida o de cómo te está afectando?",
+      "Lo siento. Una pérdida puede ser muy dolorosa y no hay un ritmo obligatorio para procesarla. ¿Quieres contarme algo de la persona o de cómo te está afectando?"
+    ],
+    "actions": [
+      "talk",
+      "play",
+      "dbt"
+    ],
+    "followUpRequired": false
+  },
+  {
+    "intent": "high_arousal",
+    "priority": "normal",
+    "keywords": [
+      "alterado",
+      "activacion"
+    ],
+    "patterns": [
+      "estoy muy alterado",
+      "estoy muy activado",
+      "no puedo calmarme",
+      "tengo mucha tension",
+      "estoy alterado",
+      "mucha tension",
+      "no consigo calmarme",
+      "estoy acelerado"
+    ],
+    "responses": [
+      "¿Qué notas en este momento? Si hay síntomas físicos preocupantes, conviene atenderlos antes de practicar habilidades.",
+      "Podemos ir más despacio. No tienes que obligarte a calmarte. ¿Qué notas en este momento?"
+    ],
+    "actions": [
+      "talk",
+      "play",
+      "dbt"
+    ],
+    "followUpRequired": false
+  },
+  {
+    "intent": "loneliness",
+    "patterns": [
+      "estoy solo",
+      "me siento solo",
+      "soledad",
+      "me siento muy solo",
+      "no tengo amigos",
+      "nadie me escucha",
+      "nadie me entiende",
+      "no tengo a nadie",
+      "me siento aislado"
+    ],
+    "responses": [
+      "Sentir que no tienes con quién compartirlo puede pesar muchísimo. ¿Es la sensación de estar solo ahora o de no sentirte comprendido?"
+    ]
+  },
+  {
+    "intent": "boredom",
+    "patterns": [
+      "me aburro",
+      "estoy aburrido",
+      "aburrimiento",
+      "no tengo nada que hacer",
+      "necesito hacer algo",
+      "me cuesta estar sin hacer nada"
+    ],
+    "responses": [
+      "A veces estar sin estímulos resulta incómodo. No tienes que llenar cada momento. ¿Te apetece una actividad tranquila o hablar de lo que te ronda?"
+    ]
+  },
+  {
+    "intent": "sleep",
+    "patterns": [
+      "no puedo dormir",
+      "no consigo dormir",
+      "insomnio",
+      "me cuesta conciliar el sueno",
+      "mi cabeza no me deja dormir",
+      "no he dormido"
+    ],
+    "responses": [
+      "Debe de ser difícil intentar descansar cuando sigues sintiéndote activo. ¿Te mantienen despierto los pensamientos, el entorno u otra cosa?"
+    ]
+  },
+  {
+    "intent": "eating_concern",
+    "patterns": [
+      "quiero provocarme el vomito",
+      "quiero dejar de comer",
+      "no quiero comer para adelgazar",
+      "tengo miedo de comer",
+      "me siento culpable por comer",
+      "me da miedo engordar"
+    ],
+    "responses": [
+      "Gracias por contarlo. No voy a recomendarte restringir la comida ni provocarte el vómito. Puedes pedir apoyo a un profesional o a alguien de confianza. ¿Qué emoción o preocupación aparece alrededor de comer?"
+    ]
+  },
+  {
+    "intent": "uncertainty",
+    "patterns": [
+      "no se",
+      "ni idea",
+      "no lo se",
+      "no sabria decirte",
+      "no entiendo que me pasa"
+    ],
+    "responses": [
+      "No tienes que saberlo todavía. Podemos empezar con algo muy sencillo. ¿Prefieres describir cómo estás ahora o hacer algo tranquilo?"
+    ]
+  }
+]

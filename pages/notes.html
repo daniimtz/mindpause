@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- MindPause PWA -->
+    <meta charset="utf-8">
+    <meta name="format-detection" content="telephone=no, email=no, address=no">
+    <meta name="theme-color" content="#141b1a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <link rel="manifest" href="../manifest.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/pwa/icon-180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../assets/pwa/icon-192.png">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+    <script defer src="../pwa-register.js"></script>
+<!-- Fin MindPause PWA -->
+
+    
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Escritura | MindPause</title>
+<script src="../js/main.js" defer></script>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/notes.css">
+
+    <script src="../js/notes.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="../index.html" class="back-link"
+               aria-label="Volver">←</a>
+
+            <h1 class="page-title">Escritura</h1>
+
+        </div>
+    </header>
+
+    <main class="container notes-layout">
+
+        <div class="notes-header">
+
+            <h2>Nota personal</h2>
+
+            <span class="muted">Local</span>
+
+        </div>
+
+        <textarea
+            id="notes-editor"
+            aria-label="Nota personal"
+            placeholder="Escribe lo que tengas en mente..."
+            spellcheck="false"></textarea>
+
+        <div class="notes-toolbar">
+
+            <span id="word-count">0 palabras</span>
+
+            <button id="export-note"
+                    class="secondary-button">
+                Exportar
+            </button>
+
+            <button id="delete-note"
+                    class="secondary-button">
+                Borrar
+            </button>
+
+        </div>
+
+        <button id="save-note" class="primary-button">
+            Guardar en este dispositivo
+        </button>
+
+        <p id="save-status"
+           class="muted"
+           role="status"></p>
+
+        <p class="muted privacy-note">
+            Las notas guardadas permanecen en el
+            almacenamiento del navegador. No están
+            cifradas y pueden perderse al borrar
+            los datos de navegación.
+        </p>
+
+    </main>
+
+</body>
+</html>

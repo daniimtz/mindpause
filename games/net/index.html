@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- MindPause PWA -->
+    <meta charset="utf-8">
+    <meta name="format-detection" content="telephone=no, email=no, address=no">
+    <meta name="theme-color" content="#141b1a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <link rel="manifest" href="../../manifest.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../assets/pwa/icon-180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../assets/pwa/icon-192.png">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+    <script defer src="../../pwa-register.js"></script>
+<!-- Fin MindPause PWA -->
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redes | MindPause</title>
+<link rel="stylesheet" href="../../css/global.css">
+<link rel="stylesheet" href="../shared/play.css">
+<script src="../../js/main.js" defer></script>
+<script type="module" src="../shared/play.js"></script>
+</head>
+<body class="mp-play" data-game="net">
+<header class="mp-top"><div class="mp-top-inner">
+<a class="mp-back" href="../../pages/games.html" aria-label="Volver a juegos">←</a>
+<a class="mp-brand" href="../../pages/games.html">mindpause.</a>
+<a class="mp-back-home" href="../../index.html">Inicio</a>
+</div></header>
+<main class="mp-main">
+<div class="mp-heading"><div><h1>Redes</h1><p id="subtitle"></p></div>
+<label class="mp-level">Dificultad <select id="difficulty"><option value="0">Suave</option><option value="1">Media</option><option value="2">Avanzada</option></select></label></div>
+<div class="mp-game-shell">
+<section class="mp-board-panel" aria-label="Tablero">
+<div id="board" class="mp-board"></div><div id="game-input" class="mp-tool-row"></div>
+<p id="status" class="mp-status" role="status" aria-live="polite"></p>
+</section>
+<aside class="mp-side">
+<section class="mp-box"><h2>Controles</h2><div class="mp-tool-row"><button id="new" class="mp-tool is-primary">Nuevo</button><button id="undo" class="mp-tool">Deshacer</button><button id="hint" class="mp-tool">Pista</button><button id="restart" class="mp-tool">Reiniciar</button></div></section>
+<section class="mp-box"><h2>Cómo jugar</h2><p id="instructions"></p></section>
+<p id="saved" class="mp-save" role="status"></p>
+</aside>
+</div></main>
+</body></html>

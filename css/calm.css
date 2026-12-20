@@ -1,0 +1,79 @@
+
+.calm-layout {
+    display: grid;
+    gap: 20px;
+    max-width: 700px;
+}
+
+.breathing-card {
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+}
+
+.breathing-area {
+    display: grid;
+    place-items: center;
+
+    width: 100%;
+    height: 250px;
+}
+
+.breathing-circle {
+    width: 110px;
+    height: 110px;
+
+    border-radius: 50%;
+    background: var(--primary);
+
+    box-shadow:
+        0 0 0 20px #b4d7c315,
+        0 0 0 40px #b4d7c308;
+
+    transform: scale(1);
+}
+
+.breathing-circle.inhale {
+    transform: scale(1.6);
+    transition: transform 4s ease-in-out;
+}
+
+.breathing-circle.exhale {
+    transform: scale(1);
+    transition: transform 6s ease-in-out;
+}
+
+#breathing-text {
+    color: var(--primary);
+}
+
+.breathing-card .muted {
+    font-size: 0.8rem;
+}
+
+.grounding {
+    display: block;
+}
+
+.grounding summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.grounding p {
+    margin-top: 20px;
+    color: var(--text-muted);
+}
+
+.grounding ol {
+    padding: 20px 0 0 24px;
+    line-height: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .breathing-circle {
+        transform: none !important;
+    }
+
+}
